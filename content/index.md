@@ -7,6 +7,12 @@ title: German Study Wiki
 Welcome to my personal German language knowledge base. I use this wiki to organize grammar rules, verb conjugations, vocabulary, and everyday phrases—synced across my devices in Markdown and published automatically to the web.
 
 ## Study Areas
-- **Grammar** — Cases, sentence structure, prepositions, and modal verbs
-- **Vocabulary** — Thematic word lists, gender patterns, and idioms
-- **Verbs** — Separable prefixes, irregular forms, and tense drills
+
+### [[Grammar/index|Grammar (Grammatik)]]
+Core structural rules of the German language, including grammatical cases (*Nominativ*, *Akkusativ*, *Dativ*, *Genitiv*), word order, prepositions, and sentence patterns—explained first in simple German with English summaries below.
+
+### [[Vocabulary/index|Vocabulary (Wortschatz)]]
+Thematic word lists, nouns with their grammatical gender (*der*, *die*, *das*) and plural forms, adjectives, and everyday expressions—structured with simple German definitions first so you think in German before checking the English translation.
+
+### [[Verbs/index|Verbs (Verben)]]
+Action and modal verbs with full present-tense (*Präsens*) conjugation tables, past forms (*Präteritum* and *Perfekt*), auxiliary verbs (*haben* vs. *sein*), separable prefixes, and governed cases.
