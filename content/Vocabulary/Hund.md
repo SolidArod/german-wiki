@@ -1,5 +1,5 @@
 ---
-title: der Hund (dog)
+title: der Hund
 tags:
   - vocabulary
   - animals
@@ -8,11 +8,23 @@ gender: der
 plural: die Hunde
 ---
 
-## Meaning & Usage
-- **English:** dog
-- **Part of Speech:** Noun (Masculine)
-- **Related:** [[Accusative-Case]], [[haben]]
+## Grammatik & Formen
+- **Artikel / Genus:** der (maskulin)
+- **Plural:** die Hunde
+- **Wortart:** Nomen
 
-## Examples
-- *Der **Hund** schläft.* — The dog is sleeping. (Nominative)
-- *Ich habe einen **Hund**.* — I have a dog. (Accusative)
+## Einfache Erklärung (Deutsch)
+Ein **Hund** ist ein beliebtes Haustier mit vier Beinen und einem Schwanz. Er bellt (*„wuff“*) und geht gerne mit Menschen spazieren.
+
+## Beispiele
+- *Der **Hund** schläft auf dem Sofa.*
+- *Ich habe einen **Hund**.*
+
+## Verwandte Themen
+- [[Akkusativ]], [[haben]]
+
+---
+
+## Bedeutung (Englisch)
+- **English:** dog
+- **Notes:** Masculine noun (`der`), so in the accusative case it becomes *den Hund* / *einen Hund*.

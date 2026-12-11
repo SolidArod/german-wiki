@@ -7,12 +7,11 @@ auxiliary: haben / sein
 separable: false
 ---
 
-## Meaning
-- **English:** 
-- **Case Governed:** Accusative / Dative / Preposition
+## Einfache Erklärung (Deutsch)
+Erkläre das Verb hier auf sehr einfachem Deutsch.
 
-## Present Tense (Präsens)
-| Pronoun | Form |
+## Konjugation (Präsens)
+| Pronomen | Form |
 | :--- | :--- |
 | ich | |
 | du | |
@@ -21,9 +20,18 @@ separable: false
 | ihr | |
 | sie/Sie | |
 
-## Past Forms
+## Vergangenheit
 - **Präteritum:** 
 - **Perfekt:** hat/ist + 
 
-## Examples
-- *German sentence here.* — English translation here.
+## Beispiele
+- *Deutscher Beispielsatz hier.*
+
+## Verwandte Themen
+- [[]]
+
+---
+
+## Bedeutung (Englisch)
+- **English:** 
+- **Case Governed:** Akkusativ / Dativ / Präposition

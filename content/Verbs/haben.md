@@ -1,5 +1,5 @@
 ---
-title: haben (to have)
+title: haben
 tags:
   - verb
   - irregular
@@ -8,11 +8,11 @@ auxiliary: haben
 separable: false
 ---
 
-## Meaning
-- **English:** to have
-- **Case Governed:** [[Accusative-Case]]
-## Present Tense (Präsens)
-| Pronoun | Form |
+## Einfache Erklärung (Deutsch)
+Wenn du etwas **hast**, gehört es dir oder es ist bei dir. Zum Beispiel: Du hast ein Buch, Zeit oder einen Hund.
+
+## Konjugation (Präsens)
+| Pronomen | Form |
 | :--- | :--- |
 | ich | habe |
 | du | **hast** |
@@ -21,9 +21,18 @@ separable: false
 | ihr | habt |
 | sie/Sie | haben |
 
-## Past Forms
+## Vergangenheit
 - **Präteritum:** hatte
 - **Perfekt:** hat gehabt
 
-## Examples
-- *Ich **habe** einen [[Hund]].* — I have a dog.
+## Beispiele
+- *Ich **habe** einen [[Hund]].*
+- *Wir **haben** heute keine Zeit.*
+
+## Verwandte Themen
+- [[Akkusativ]]
+
+---
+## Bedeutung (Englisch)
+- **English:** to have
+- **Case Governed:** Always takes the accusative case (*Akkusativ*) for the direct object.

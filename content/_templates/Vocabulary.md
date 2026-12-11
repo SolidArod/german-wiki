@@ -7,10 +7,22 @@ gender: der / die / das
 plural: 
 ---
 
-## Meaning & Usage
-- **English:** 
-- **Part of Speech:** Noun / Adjective / Adverb
-- **Related:** [[]]
+## Grammatik & Formen
+- **Artikel / Genus:** 
+- **Plural:** 
+- **Wortart:** Nomen / Adjektiv / Adverb
 
-## Examples
-- *German sentence here.* — English translation here.
+## Einfache Erklärung (Deutsch)
+Erkläre das Wort hier auf sehr einfachem Deutsch (A1-Niveau).
+
+## Beispiele
+- *Deutscher Beispielsatz hier.*
+
+## Verwandte Themen
+- [[]]
+
+---
+
+## Bedeutung (Englisch)
+- **English:** 
+- **Notes / Nuance:** 

@@ -5,16 +5,21 @@ tags:
   - A1
 ---
 
-## Core Rule
-Explain the rule concisely here.
+## Einfache Erklärung (Deutsch)
+Erkläre die Regel hier mit sehr einfachen Wörtern.
 
-## Pattern / Table
-| Case / Type | Rule | Example |
+## Muster & Tabelle
+| Fall / Typ | Regel | Beispiel |
 | :--- | :--- | :--- |
 | | | |
 
-## Common Mistakes
-- Watch out for...
+## Typische Fehler
+- Achte auf...
 
-## Related Notes
+## Verwandte Themen
 - [[]]
+
+---
+
+## Erklärung (Englisch)
+- **English Summary:** 
