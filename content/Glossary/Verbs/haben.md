@@ -18,12 +18,18 @@ auxiliary: haben
 separable: false
 ---
 
-**Schnellnavigation:** [[#Einfache Erklärung (Deutsch)]] • [[#Konjugation (Präsens)]] • [[#Vergangenheit]] • [[#Beispiele]] • [[#Bedeutung (Englisch)]]
+**Schnellnavigation:** [[#Einfache Erklärung (Deutsch)]] • [[#Aussprache]] • [[#Konjugation (Präsens)]] • [[#Vergangenheit]] • [[#Beispiele]] • [[#Bedeutung (Englisch)]]
 
 ---
 
 ## Einfache Erklärung (Deutsch)
 Wenn du etwas **hast**, gehört es dir oder es ist bei dir. Zum Beispiel: Du hast ein Buch, Zeit oder einen Hund.
+
+## Aussprache
+> [!info]+ Phonetik & Audio
+> - **IPA:** `/ˈhaːbn̩/`
+> - **Silben:** **ha**·ben
+> - **Audio:** [Auf dict.cc anhören](https://www.dict.cc/?s=haben)
 
 ## Konjugation (Präsens)
 > [!abstract]+ Präsens-Tabelle
@@ -54,4 +60,5 @@ Wenn du etwas **hast**, gehört es dir oder es ist bei dir. Zum Beispiel: Du has
 ## Bedeutung (Englisch)
 > [!tip]- Englische Übersetzung anzeigen (Tippen zum Öffnen)
 > - **English:** to have
+> - **Pronunciation Breakdown:** **ha**·ben — `'ha'` like *"father"* (long *ah*); `'ben'` like *"open"* (soft, swallowed *n*)
 > - **Case Governed:** Always takes the accusative case (*Akkusativ*) for the direct object.
