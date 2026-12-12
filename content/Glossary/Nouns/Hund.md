@@ -22,7 +22,7 @@ plural: die Hunde
 > - **Wortart:** Nomen
 
 ## Einfache Erklärung (Deutsch)
-Ein **Hund** ist ein beliebtes Haustier mit vier Beinen. Er bellt (*„wuff“*) und geht gerne mit Menschen spazieren.
+Ein **Hund** ist ein beliebtes Haustier [[mit]] vier Beinen. Er bellt (*„wuff“*) und geht gerne [[mit]] Menschen spazieren.
 
 ## Aussprache
 > [!info]+ Phonetik & Audio
@@ -33,7 +33,7 @@ Ein **Hund** ist ein beliebtes Haustier mit vier Beinen. Er bellt (*„wuff“*)
 ## Beispiele
 > [!example]+ Beispielsätze
 > - *Der **Hund** schläft auf dem Sofa.*
-> - *Ich gehe mit dem **Hund** im Park spazieren.*
+> - *Ich gehe [[mit]] dem **Hund** im Park spazieren.*
 
 ## Wortfamilie & Herkunft
 > [!note]- Wortfamilie & Etymologie anzeigen
