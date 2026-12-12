@@ -8,12 +8,18 @@ tags:
 case: Dativ
 ---
 
-**Schnellnavigation:** [[#Einfache Erklärung (Deutsch)]] • [[#Grammatik & Kasus]] • [[#Beispiele]] • [[#Bedeutung (Englisch)]]
+**Schnellnavigation:** [[#Einfache Erklärung (Deutsch)]] • [[#Aussprache]] • [[#Grammatik & Kasus]] • [[#Beispiele]] • [[#Wortfamilie & Herkunft]] • [[#Bedeutung (Englisch)]]
 
 ---
 
 ## Einfache Erklärung (Deutsch)
 
+
+## Aussprache
+> [!info]+ Phonetik & Audio
+> - **IPA:** `/.../`
+> - **Silben:** **...**
+> - **Audio:** [Auf dict.cc anhören](https://www.dict.cc/?s={{title}})
 
 ## Grammatik & Kasus
 > [!abstract]+ Kasus & Verschmelzungen
@@ -24,6 +30,11 @@ case: Dativ
 > [!example]+ Beispielsätze
 > - **
 
+## Wortfamilie & Herkunft
+> [!note]- Wortfamilie & Etymologie anzeigen
+> - **Wortfamilie:** 
+> - **Herkunft:** 
+
 ## Verwandte Themen
 - 
 
@@ -32,4 +43,6 @@ case: Dativ
 ## Bedeutung (Englisch)
 > [!tip]- Englische Übersetzung anzeigen (Tippen zum Öffnen)
 > - **English:** 
+> - **Pronunciation Breakdown:** 
 > - **Case Governed:** 
+> - **Etymology & Cognate:** 
