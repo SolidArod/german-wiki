@@ -9,10 +9,10 @@ configuration:
   locale: en-US
   baseUrl: "solidarod.github.io/german-wiki"
   ignorePatterns:
-  - "_templates"
-    - private
-    - templates
-    - .obsidian
+      - "_templates"
+      - private
+      - templates
+      - .obsidian
   theme:
     fontOrigin: googleFonts
     cdnCaching: true
