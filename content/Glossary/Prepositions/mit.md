@@ -4,14 +4,21 @@ tags:
   - prepositions
   - dative
   - A1
+case: Dativ
 ---
 
-**Schnellnavigation:** [[#Einfache Erklärung (Deutsch)]] • [[#Grammatik & Kasus]] • [[#Beispiele]] • [[#Bedeutung (Englisch)]]
+**Schnellnavigation:** [[#Einfache Erklärung (Deutsch)]] • [[#Aussprache]] • [[#Grammatik & Kasus]] • [[#Beispiele]] • [[#Wortfamilie & Herkunft]] • [[#Bedeutung (Englisch)]]
 
 ---
 
 ## Einfache Erklärung (Deutsch)
 Das Wort **mit** ist eine Präposition. Man benutzt es, wenn zwei Personen oder Dinge zusammen sind oder wenn man ein Werkzeug oder Verkehrsmittel benutzt (zum Beispiel: *mit dem Bus* oder *mit einem Freund*).
+
+## Aussprache
+> [!info]+ Phonetik & Audio
+> - **IPA:** `/mɪt/`
+> - **Silben:** **mit**
+> - **Audio:** [Auf dict.cc anhören](https://www.dict.cc/?s=mit)
 
 ## Grammatik & Kasus
 > [!abstract]+ Immer mit Dativ!
@@ -27,6 +34,11 @@ Das Wort **mit** ist eine Präposition. Man benutzt es, wenn zwei Personen oder 
 > - *Fährst du **mit** dem Zug nach Frankfurt?*
 > - *Trinkst du deinen Kaffee **mit** Milch?*
 
+## Wortfamilie & Herkunft
+> [!note]- Wortfamilie & Etymologie anzeigen
+> - **Wortfamilie:** miteinander, mitkommen, mitmachen, das Mitglied, das Mitleid, der Mitarbeiter
+> - **Herkunft:** Althochdeutsch *mit* / *miti* (germanisch *\*midi*, verwandt mit der Idee von „in der Mitte / zusammen“).
+
 ## Verwandte Themen
 - [[Dativ]], [[Prepositions]], [[Hund]]
 
@@ -35,4 +47,6 @@ Das Wort **mit** ist eine Präposition. Man benutzt es, wenn zwei Personen oder 
 ## Bedeutung (Englisch)
 > [!tip]- Englische Übersetzung anzeigen (Tippen zum Öffnen)
 > - **English:** with / by (means of transport or tool)
+> - **Pronunciation Breakdown:** **mit** — `'m'` like *"man"*; `'it'` like *"mitt"* (short, crisp *i*)
 > - **Case Governed:** Always governs the **dative case** (*Dativ*). Unlike English, *mit* is used for transportation (*mit dem Bus* = by bus).
+> - **Etymology & Cognate:** Related to Old English **mid** ("with", preserved today in **midwife** = literally "with-woman", and **amid** / **middle**).
