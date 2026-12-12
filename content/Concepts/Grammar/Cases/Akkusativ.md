@@ -1,36 +1,60 @@
 ---
-title: Akkusativ
+title: Akkusativ (4. Fall)
+aliases:
+  - Akkusativ
+  - 4. Fall
+  - Wen-Fall
 tags:
   - grammar
   - cases
   - A1
 ---
 
-**Schnellnavigation:** [[#Einfache Erklärung (Deutsch)]] • [[#Artikel im Akkusativ]] • [[#Typische Fehler]] • [[#Erklärung (Englisch)]]
+**Schnellnavigation:** [[#Einfache Erklärung (Deutsch)]] • [[#Aussprache]] • [[#Artikel im Akkusativ]] • [[#Wann benutzt man den Akkusativ?]] • [[#Beispiele]] • [[#Herkunft & Begriffe]] • [[#Erklärung (Englisch)]]
 
 ---
 
 ## Einfache Erklärung (Deutsch)
-Der **Akkusativ** zeigt, **[[Wer|wen]]** oder **was** man meint. Nach vielen Verben wie [[haben]], *sehen* oder *kaufen* benutzt man den Akkusativ. Nur **der** (maskulin) ändert sich zu **den** (oder **einen**).
+Der **Akkusativ** (auch **4. Fall** oder **Wen-Fall**) zeigt das **direkte Objekt** im Satz – also die Person oder Sache, mit der etwas gemacht wird. Man fragt danach mit **„Wen oder was?“** (zum Beispiel: *Wen siehst du? – Ich sehe **den Hund**.*). Nur bei **maskulinen** Nomen (*der* → *den*, *ein* → *einen*) ändert sich der Artikel!
+
+## Aussprache
+> [!info]+ Phonetik & Audio
+> - **IPA:** `/ˈakuzatiːf/`
+> - **Silben:** **Ak**·ku·sa·tiv
+> - **Audio:** [Auf dict.cc anhören](https://www.dict.cc/?s=Akkusativ)
 
 ## Artikel im Akkusativ
-> [!abstract]+ Artikel-Tabelle
-> | Genus | Bestimmt | Unbestimmt | Beispiel |
+> [!abstract]+ Formen (Nominativ → Akkusativ)
+> | Genus / Numerus | Bestimmter Artikel | Unbestimmter Artikel | Negation |
 > | :--- | :--- | :--- | :--- |
-> | Maskulin | **den** | **einen** | Ich [[haben|habe]] **einen** [[Hund]]. |
-> | Feminin | die | eine | Sie liest **eine** Zeitung. |
-> | Neutrum | das | ein | Wir kaufen **ein** Buch. |
-> | Plural | die | — | Er sieht **die** Kinder. |
+> | **Maskulin** (*der*) | **den** | **einen** | **keinen** |
+> | **Feminin** (*die*) | **die** | **eine** | **keine** |
+> | **Neutrum** (*das*) | **das** | **ein** | **kein** |
+> | **Plural** (*die*) | **die** | *(keiner)* | **keine** |
 
-## Typische Fehler
-> [!warning]- Typische Fehler anzeigen
-> - Nicht sagen: *„Ich [[haben|habe]] ein Hund.“* → Richtig: *„Ich [[haben|habe]] **einen** Hund.“*
+## Wann benutzt man den Akkusativ?
+- **Nach den meisten Verben (direktes Objekt):** *[[haben]], sehen, kaufen, essen, trinken, brauchen, lieben, suchen*
+- **Nach Akkusativ-Präpositionen:** *für, um, durch, gegen, ohne, bis*
+- **Bei Wechselpräpositionen auf die Frage „Wohin?“:** *in, an, auf, unter, über, vor, hinter, neben, zwischen* (Bewegung zu einem Ziel)
+
+## Beispiele
+> [!example]+ Beispielsätze
+> - *Ich [[haben|habe]] **einen** [[Hund]].* (Was habe ich? → Maskulin: *ein* → **einen**)
+> - *[[wer|Wen]] besuchst du morgen? – Ich besuche **den** Freund.*
+> - *Das Buch ist **für** **den** Lehrer.* (Präposition *für* + Akkusativ)
+
+## Herkunft & Begriffe
+> [!note]- Wort- & Begriffsherkunft anzeigen
+> - **Wort- & Begriffsherkunft:** Vom lateinischen *casus accusativus* („der die Ursache / das Ziel anzeigende Fall“, aus *accusare* = „anklagen / als Grund nennen“; eine römische Übersetzung des griechischen *aitiatikē ptōsis*). Auf Deutsch nennt man ihn auch **Wen-Fall**, weil man mit *„Wen oder was?“* danach fragt.
+> - **Verwandte Begriffe:** Nominativ (1. Fall / Wer-Fall), [[Dativ]] (3. Fall / Wem-Fall), Genitiv (2. Fall / Wessen-Fall)
 
 ## Verwandte Themen
-- [[haben]], [[Hund]]
+- [[Dativ]], [[Bestimmt]], [[Prepositions]], [[haben]], [[Hund]], [[wer]]
 
 ---
 
 ## Erklärung (Englisch)
 > [!tip]- Englische Erklärung anzeigen (Tippen zum Öffnen)
-> - **English Summary:** The **accusative case** marks the direct object of a transitive verb. Only masculine articles change (`der` → `den`, `ein` → `einen`); feminine, neuter, and plural remain identical to the nominative case.
+> - **English Summary:** The **accusative case** (*Akkusativ*) marks the **direct object** of a sentence—the person or thing directly receiving the action—and answers *"Whom or what?"* (*Wen oder was?*). Only **masculine** singular articles and pronouns change form (*der → den*, *ein → einen*, *er → ihn*).
+> - **Pronunciation Breakdown:** **Ak**·ku·sa·tiv — `'Ak'` like *"ah-k"* (short *ah*, stress on first syllable); `'ku'` like *"koo"*; `'sa'` like *"zah"* (*s* between vowels sounds like *z*); `'tiv'` like *"teef"* (final *v* sounds like *f* in German)
+> - **Etymology & Term Origin:** From Latin *casus accusativus* (a Roman mistranslation of Greek *aitiatikē ptōsis* "case of what is caused/affected", from *aitia* "cause", which Romans confused with *accuse*), parallel to English **accusative** and **accuse**.
