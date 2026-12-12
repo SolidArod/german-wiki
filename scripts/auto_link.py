@@ -100,8 +100,14 @@ def link_line(line: str, current_slug: str, sorted_terms, linked_slugs: set) -> 
             flags = 0 if term_lower[0].isupper() else re.IGNORECASE
             word_re = re.compile(rf"(?<![\wÄÖÜäöüß])({re.escape(term_lower)})(?![\wÄÖÜäöüß])", flags)
             if word_re.search(segment):
-                # Replace only the first occurrence in this note and preserve original casing
-                segment = word_re.sub(lambda m: f"[[{slug}|{m.group(1)}]]", segment, count=1)
+                is_table_row = stripped.startswith("|")
+                def _fmt(m, s=slug, tbl=is_table_row):
+                    matched = m.group(1)
+                    if matched == s:
+                        return f"[[{s}]]"
+                    sep = r"\|" if tbl else "|"
+                    return f"[[{s}{sep}{matched}]]"
+                segment = word_re.sub(_fmt, segment, count=1)
                 linked_slugs.add(slug)
         parts[i] = segment
 
