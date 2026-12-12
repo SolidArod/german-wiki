@@ -1,5 +1,15 @@
 ---
 title: haben
+aliases:
+  - habe
+  - hast
+  - hat
+  - habt
+  - hatte
+  - hattest
+  - hatten
+  - hattet
+  - gehabt
 tags:
   - verb
   - irregular

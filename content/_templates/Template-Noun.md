@@ -1,10 +1,12 @@
 ---
-title: "{{title}}"
+title: "der/die/das {{title}}"
+aliases:
+  - 
 tags:
-  - vocabulary
+  - nouns
   - A1
-gender: der / die / das
-plural: 
+gender: der
+plural: die 
 ---
 
 **Schnellnavigation:** [[#Grammatik & Formen]] • [[#Einfache Erklärung (Deutsch)]] • [[#Beispiele]] • [[#Bedeutung (Englisch)]]
@@ -12,24 +14,24 @@ plural:
 ---
 
 ## Grammatik & Formen
-> [!abstract]+ Formen & Details (Tippen zum Einklappen)
-> - **Artikel / Genus:** 
-> - **Plural:** 
-> - **Wortart:** Nomen / Adjektiv / Adverb
+> [!abstract]+ Formen & Details
+> - **Artikel / Genus:** der / die / das
+> - **Plural:** die 
+> - **Wortart:** Nomen
 
 ## Einfache Erklärung (Deutsch)
-Erkläre das Wort hier auf sehr einfachem Deutsch (A1-Niveau).
+
 
 ## Beispiele
 > [!example]+ Beispielsätze
-> - *Deutscher Beispielsatz hier.*
+> - **
 
 ## Verwandte Themen
-- [[Verwandtes-Thema]]
+- 
 
 ---
 
 ## Bedeutung (Englisch)
 > [!tip]- Englische Übersetzung anzeigen (Tippen zum Öffnen)
 > - **English:** 
-> - **Notes / Nuance:** 
+> - **Notes:** 

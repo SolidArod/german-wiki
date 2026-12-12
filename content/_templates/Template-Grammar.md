@@ -1,29 +1,31 @@
 ---
 title: "{{title}}"
+aliases:
+  - 
 tags:
   - grammar
   - A1
 ---
 
-**Schnellnavigation:** [[#Einfache Erklärung (Deutsch)]] • [[#Muster & Tabelle]] • [[#Typische Fehler]] • [[#Erklärung (Englisch)]]
+**Schnellnavigation:** [[#Einfache Erklärung (Deutsch)]] • [[#Regeln & Tabelle]] • [[#Typische Fehler]] • [[#Erklärung (Englisch)]]
 
 ---
 
 ## Einfache Erklärung (Deutsch)
-Erkläre die Regel hier mit sehr einfachen Wörtern.
 
-## Muster & Tabelle
-> [!abstract]+ Übersichtstabelle
-> | Fall / Typ | Regel | Beispiel |
+
+## Regeln & Tabelle
+> [!abstract]+ Übersicht
+> | Kategorie | Form | Beispiel |
 > | :--- | :--- | :--- |
-> | | | |
+> |  |  |  |
 
 ## Typische Fehler
 > [!warning]- Typische Fehler anzeigen
-> - Achte auf...
+> - Nicht sagen: *„...“* → Richtig: *„...“*
 
 ## Verwandte Themen
-- [[Verwandtes-Thema]]
+- 
 
 ---
 

@@ -1,9 +1,11 @@
 ---
 title: "{{title}}"
+aliases:
+  - 
 tags:
   - phrases
   - A1
-register: Alltag / Formell / Umgangssprache
+register: Alltag
 ---
 
 **Schnellnavigation:** [[#Einfache Erklärung (Deutsch)]] • [[#Verwendung & Kontext]] • [[#Beispiele]] • [[#Bedeutung (Englisch)]]
@@ -11,19 +13,19 @@ register: Alltag / Formell / Umgangssprache
 ---
 
 ## Einfache Erklärung (Deutsch)
-Erkläre die Redewendung hier auf sehr einfachem Deutsch (A1-Niveau).
+
 
 ## Verwendung & Kontext
 > [!abstract]+ Details & Tonfall
 > - **Stil:** Alltagssprache / Formell
-> - **Wann benutzt man das?** 
+> - **Typische Antworten:** 
 
 ## Beispiele
 > [!example]+ Beispielsätze
-> - *Deutscher Beispielsatz hier.*
+> - **
 
 ## Verwandte Themen
-- [[Verwandtes-Thema]]
+- 
 
 ---
 
