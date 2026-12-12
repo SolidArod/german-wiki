@@ -11,7 +11,7 @@ tags:
 ---
 
 ## Einfache Erklärung (Deutsch)
-Der **Akkusativ** zeigt, **wen** oder **was** man meint. Nach vielen Verben wie [[haben]], *sehen* oder *kaufen* benutzt man den Akkusativ. Nur **der** (maskulin) ändert sich zu **den** (oder **einen**).
+Der **Akkusativ** zeigt, **[[Wer|wen]]** oder **was** man meint. Nach vielen Verben wie [[haben]], *sehen* oder *kaufen* benutzt man den Akkusativ. Nur **der** (maskulin) ändert sich zu **den** (oder **einen**).
 
 ## Artikel im Akkusativ
 > [!abstract]+ Artikel-Tabelle

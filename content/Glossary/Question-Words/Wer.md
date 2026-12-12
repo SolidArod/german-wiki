@@ -15,7 +15,7 @@ tags:
 ---
 
 ## Einfache Erklärung (Deutsch)
-Mit dem Fragewort **wer** fragt man nach einer **Person** (im Nominativ). Man möchte wissen: *Welche Person macht etwas oder ist da?*
+[[mit|Mit]] dem Fragewort **wer** fragt man nach einer **Person** (im Nominativ). Man möchte wissen: *Welche Person macht etwas oder ist da?*
 
 ## Aussprache
 > [!info]+ Phonetik & Audio
@@ -35,7 +35,7 @@ Mit dem Fragewort **wer** fragt man nach einer **Person** (im Nominativ). Man m�
 ## Beispiele
 > [!example]+ Beispielsätze
 > - ***Wer** kommt heute zur Party?* – *Anna und Lukas kommen.*
-> - ***Wer** hat einen [[Hund]]?*
+> - ***Wer** [[haben|hat]] einen [[Hund]]?*
 
 ## Wortfamilie & Herkunft
 > [!note]- Wortfamilie & Etymologie anzeigen
