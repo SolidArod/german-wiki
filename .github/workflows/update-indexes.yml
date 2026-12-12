@@ -1,0 +1,42 @@
+name: Auto-Update Folder Indexes
+
+on:
+  push:
+    branches:
+      - v5
+    paths:
+      - 'content/**/*.md'
+      - '!content/**/index.md'
+      - 'scripts/update_indexes.py'
+
+permissions:
+  contents: write
+
+jobs:
+  update-indexes:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: v5
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Update folder index.md files
+        run: python scripts/update_indexes.py
+
+      - name: Commit and push updated indexes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/**/index.md
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: auto-update folder index entries"
+            git push
+          else
+            echo "No index changes needed."
+          fi
