@@ -21,7 +21,8 @@ a.internal {
 }
 
 // 2. Links pointing to larger grammar/structural pages under Concepts/: classic blue link
-a.internal[href*="Concepts/"] {
+a.internal[data-slug*="Concepts/" i],
+a.internal[href*="concepts/" i] {
   color: var(--secondary) !important;
   text-decoration: underline;
   text-decoration-style: solid;
