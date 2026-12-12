@@ -25,7 +25,7 @@ Der **Dativ** zeigt oft den **Empfänger** (*Wem?* — z. B. *Ich gebe **dem** F
 ## Wichtige Auslöser
 > [!warning]- Typische Fehler vermeiden
 > - **Dativ-Präpositionen:** [[mit]], *aus, bei, nach, seit, von, zu*.
-> - **Plural-Nomen im Dativ:** Bekommen fast immer ein extra **-n** am Ende (*mit den Freunde**n***, *mit den Hunde**n***).
+> - **Plural-Nomen im Dativ:** Bekommen fast immer ein extra **-n** am Ende (*[[mit]] den Freunde**n***, *[[mit]] den Hunde**n***).
 
 ## Verwandte Themen
 - [[Akkusativ]], [[mit]], [[Hund]]
@@ -34,4 +34,4 @@ Der **Dativ** zeigt oft den **Empfänger** (*Wem?* — z. B. *Ich gebe **dem** F
 
 ## Erklärung (Englisch)
 > [!tip]- Englische Erklärung anzeigen (Tippen zum Öffnen)
-> - **English Summary:** The **dative case** marks the indirect object (recipient) and is required after all dative prepositions (*mit, aus, bei, nach, seit, von, zu*) and static two-way prepositions. Masculine and neuter articles become **dem/einem**, feminine becomes **der/einer**, and plural becomes **den** plus an **-n** ending on the noun.
+> - **English Summary:** The **dative case** marks the indirect object (recipient) and is required after all dative [[Prepositions|prepositions]] (*[[mit]], aus, bei, nach, seit, von, zu*) and static two-way [[Prepositions|prepositions]]. Masculine and neuter articles become **dem/einem**, feminine becomes **der/einer**, and plural becomes **den** plus an **-n** ending on the noun.
