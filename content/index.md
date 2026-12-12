@@ -9,10 +9,10 @@ Welcome to my personal German language knowledge base. Everything is organized i
 ## Knowledge Base Structure
 
 ### [Concepts](./Concepts/index.md)
-Core structural mechanics of the German language, starting with [Grammar](./Concepts/Grammar/index.md) rules, cases, and sentence patterns.
+Core structural mechanics of the German language, starting with [Grammar](./Concepts/Grammar/index.md) ([Cases](./Concepts/Grammar/Cases/index.md), Prepositions, word order, and sentence patterns).
 
 ### [Glossary](./Glossary/index.md)
-The building blocks of German vocabulary, broken down by part of speech: [Verbs](./Glossary/Verbs/index.md), [Question Words](./Glossary/Question-Words/index.md), [Nouns](./Glossary/Nouns/index.md), and [Adjectives](./Glossary/Adjectives/index.md).
+The building blocks of German vocabulary, broken down by part of speech: [Verbs](./Glossary/Verbs/index.md), [Question Words](./Glossary/Question-Words/index.md), [Nouns](./Glossary/Nouns/index.md), [Adjectives](./Glossary/Adjectives/index.md), and [Prepositions](./Glossary/Prepositions/index.md).
 
 ### [Examples](./Examples/index.md)
 German in real context—from everyday [Sentences](./Examples/Sentences/index.md) and [Phrases](./Examples/Sentences/Phrases/index.md) to breakdowns from [Videos](./Examples/Videos/index.md) and [Book Examples](./Examples/Book-Examples/index.md).
