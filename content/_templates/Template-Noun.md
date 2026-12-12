@@ -9,7 +9,7 @@ gender: der
 plural: die 
 ---
 
-**Schnellnavigation:** [[#Grammatik & Formen]] • [[#Einfache Erklärung (Deutsch)]] • [[#Beispiele]] • [[#Bedeutung (Englisch)]]
+**Schnellnavigation:** [[#Grammatik & Formen]] • [[#Einfache Erklärung (Deutsch)]] • [[#Aussprache]] • [[#Beispiele]] • [[#Wortfamilie & Herkunft]] • [[#Bedeutung (Englisch)]]
 
 ---
 
@@ -22,9 +22,20 @@ plural: die
 ## Einfache Erklärung (Deutsch)
 
 
+## Aussprache
+> [!info]+ Phonetik & Audio
+> - **IPA:** `/.../`
+> - **Silben:** **...**
+> - **Audio:** [Auf dict.cc anhören](https://www.dict.cc/?s={{title}})
+
 ## Beispiele
 > [!example]+ Beispielsätze
 > - **
+
+## Wortfamilie & Herkunft
+> [!note]- Wortfamilie & Etymologie anzeigen
+> - **Wortfamilie:** 
+> - **Herkunft:** 
 
 ## Verwandte Themen
 - 
@@ -34,4 +45,5 @@ plural: die
 ## Bedeutung (Englisch)
 > [!tip]- Englische Übersetzung anzeigen (Tippen zum Öffnen)
 > - **English:** 
-> - **Notes:** 
+> - **Pronunciation Breakdown:** 
+> - **Etymology & Cognate:** 
