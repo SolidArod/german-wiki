@@ -1,52 +1,47 @@
 ---
-title: Bestimmte Artikel (der, die, das)
+title: "{{title}}"
 aliases:
-  - Bestimmte Artikel
-  - bestimmter Artikel
-  - der, die, das
+  - 
 tags:
   - grammar
-  - articles
   - A1
 ---
 
-**Schnellnavigation:** [[#Einfache Erklärung (Deutsch)]] • [[#Aussprache]] • [[#Tabelle der bestimmten Artikel]] • [[#Beispiele]] • [[#Herkunft & Begriffe]] • [[#Erklärung (Englisch)]]
+**Schnellnavigation:** [[#Einfache Erklärung (Deutsch)]] • [[#Aussprache]] • [[#Regeln & Tabelle]] • [[#Typische Fehler]] • [[#Herkunft & Begriffe]] • [[#Erklärung (Englisch)]]
 
 ---
 
 ## Einfache Erklärung (Deutsch)
-Die **bestimmten Artikel** sind **der** (maskulin), **die** (feminin), **das** (neutrum) und **die** (Plural). Man benutzt sie, wenn man über eine **konkrete, bekannte Person oder Sache** spricht (zum Beispiel: *der Hund von Anna*). Die Form ändert sich je nach Fall (Nominativ, Akkusativ, Dativ, Genitiv).
+
 
 ## Aussprache
 > [!info]+ Phonetik & Audio
-> - **der:** `/deːɐ̯/` — [dict.cc](https://www.dict.cc/?s=der)
-> - **die:** `/diː/` — [dict.cc](https://www.dict.cc/?s=die)
-> - **das:** `/das/` — [dict.cc](https://www.dict.cc/?s=das)
-> - **den / dem / des:** `/deːn/` • `/deːm/` • `/dɛs/`
+> - **IPA:** `/.../`
+> - **Silben:** **...**
+> - **Audio:** [Auf dict.cc anhören](https://www.dict.cc/?s={{title}})
 
-## Tabelle der bestimmten Artikel
-> [!abstract]+ Formen nach Genus und Kasus
-> | Kasus | Maskulin | Feminin | Neutrum | Plural |
-> | :--- | :--- | :--- | :--- | :--- |
-> | **Nominativ** | **der** | **die** | **das** | **die** |
-> | **Akkusativ** | **den** | **die** | **das** | **die** |
-> | **Dativ** | **dem** | **der** | **dem** | **den** (+ -n) |
-> | **Genitiv** | **des** (+ -s) | **der** | **des** (+ -s) | **der** |
+## Regeln & Tabelle
+> [!abstract]+ Übersicht
+> | Kategorie | Form | Beispiel |
+> | :--- | :--- | :--- |
+> |  |  |  |
 
-## Beispiele
-> [!example]+ Beispielsätze
-> - ***Der** [[Hund]] schläft auf dem Sofa.* (Nominativ)
-> - *Ich sehe **den** [[Hund]] im Park.* ([[Akkusativ]])
-> - *Ich gehe [[mit]] **dem** [[Hund]] spazieren.* ([[Dativ]])
+## Typische Fehler
+> [!warning]- Typische Fehler anzeigen
+> - Nicht sagen: *„...“* → Richtig: *„...“*
 
 ## Herkunft & Begriffe
 > [!note]- Wort- & Begriffsherkunft anzeigen
-> - **Wort- & Begriffsherkunft:** Die Artikel *der, die, das* stammen aus alten germanischen Demonstrativpronomen („dieser / jener“). Das Wort *Artikel* kommt vom lateinischen *articulus* („kleines Gelenk / Glied“).
-> - **Verwandte Begriffe:** unbestimmte Artikel (*ein, eine, ein*), Demonstrativpronomen (*dieser, jener*)
+> - **Begriffsherkunft:** 
+> - **Verwandte Begriffe:** 
 
 ## Verwandte Themen
-- [[Akkusativ]], [[Dativ]], [[Hund]], [[mit]]
+- 
 
 ---
 
-## Erklärung (Engl
+## Erklärung (Englisch)
+> [!tip]- Englische Erklärung anzeigen (Tippen zum Öffnen)
+> - **English Summary:** 
+> - **Pronunciation Breakdown:** 
+> - **Etymology & Term Origin:** 
