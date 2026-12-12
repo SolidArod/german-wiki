@@ -1,3 +1,21 @@
-@use "./variables.scss" as *;
+@use "./base.scss";
 
-// put your custom CSS here!
+// Subtle Wikipedia/Notion-style hover links instead of loud background pills
+a.internal {
+  background-color: transparent !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+  color: inherit !important;
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-decoration-color: var(--gray);
+  text-underline-offset: 3px;
+  font-weight: inherit;
+  transition: text-decoration-color 0.15s ease, color 0.15s ease;
+
+  &:hover {
+    color: var(--secondary) !important;
+    text-decoration-style: solid;
+    text-decoration-color: var(--secondary);
+  }
+}

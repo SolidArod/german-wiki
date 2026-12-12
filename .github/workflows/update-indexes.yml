@@ -1,4 +1,4 @@
-name: Auto-Update Folder Indexes
+name: Auto-Link & Update Folder Indexes
 
 on:
   push:
@@ -7,13 +7,13 @@ on:
     paths:
       - 'content/**/*.md'
       - '!content/**/index.md'
-      - 'scripts/update_indexes.py'
+      - 'scripts/*.py'
 
 permissions:
   contents: write
 
 jobs:
-  update-indexes:
+  auto-link-and-index:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -26,17 +26,20 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: Auto-link cross-references across notes
+        run: python scripts/auto_link.py
+
       - name: Update folder index.md files
         run: python scripts/update_indexes.py
 
-      - name: Commit and push updated indexes
+      - name: Commit and push updated links & indexes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add content/**/index.md
+          git add content/
           if ! git diff --cached --quiet; then
-            git commit -m "chore: auto-update folder index entries"
+            git commit -m "chore: auto-link concepts and update folder indexes"
             git push
           else
-            echo "No index changes needed."
+            echo "No link or index changes needed."
           fi
