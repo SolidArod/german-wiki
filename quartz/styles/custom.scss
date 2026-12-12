@@ -1,6 +1,6 @@
 @use "./base.scss";
 
-// Subtle Wikipedia/Notion-style hover links instead of loud background pills
+// 1. Default internal links (Glossary words, Examples): subtle dotted underline + hover preview
 a.internal {
   background-color: transparent !important;
   padding: 0 !important;
@@ -17,5 +17,19 @@ a.internal {
     color: var(--secondary) !important;
     text-decoration-style: solid;
     text-decoration-color: var(--secondary);
+  }
+}
+
+// 2. Links pointing to larger grammar/structural pages under Concepts/: classic blue link
+a.internal[href*="Concepts/"] {
+  color: var(--secondary) !important;
+  text-decoration: underline;
+  text-decoration-style: solid;
+  text-decoration-color: var(--secondary);
+  font-weight: 500;
+
+  &:hover {
+    color: var(--tertiary) !important;
+    text-decoration-color: var(--tertiary);
   }
 }
