@@ -4,18 +4,15 @@ title: German Study Wiki
 
 # Willkommen!
 
-Welcome to my personal German language knowledge base. I use this wiki to organize grammar rules, verb conjugations, vocabulary, and everyday phrases—synced across my devices in Markdown and published automatically to the web.
+Welcome to my personal German language knowledge base. Everything is organized into three pillars—core **Concepts**, individual **Glossary** building blocks, and real-world **Examples**—explained in simple German first with collapsible English translations below.
 
-## Study Areas
+## Knowledge Base Structure
 
-### [Grammar (Grammatik)](./Grammar/)
-Core structural rules of the German language, including grammatical cases (*Nominativ*, *Akkusativ*, *Dativ*, *Genitiv*), word order, prepositions, and sentence patterns—explained first in simple German with English summaries below.
+### [Concepts](./Concepts/)
+Core structural mechanics of the German language, starting with [Grammar](./Concepts/Grammar/) rules, cases, and sentence patterns.
 
-### [Vocabulary (Wortschatz)](./Vocabulary/)
-Thematic word lists, nouns with their grammatical gender (*der*, *die*, *das*) and plural forms, adjectives, and everyday expressions—structured with simple German definitions first so you think in German before checking the English translation.
+### [Glossary](./Glossary/)
+The building blocks of German vocabulary, broken down by part of speech: [Verbs](./Glossary/Verbs/), [Question Words](./Glossary/Question-Words/), [Nouns](./Glossary/Nouns/), and [Adjectives](./Glossary/Adjectives/).
 
-### [Verbs (Verben)](./Verbs/)
-Action and modal verbs with full present-tense (*Präsens*) conjugation tables, past forms (*Präteritum* and *Perfekt*), auxiliary verbs (*haben* vs. *sein*), separable prefixes, and governed cases.
-
-### [Phrases (Redewendungen)](./Phrases/)
-Everyday expressions, greetings, polite formulas, and conversational idioms—with context notes on formal vs. informal usage and collapsible English translations below.
+### [Examples](./Examples/)
+German in real context—from everyday [Sentences](./Examples/Sentences/) and [Phrases](./Examples/Sentences/Phrases/) to breakdowns from [Videos](./Examples/Videos/) and [Book Examples](./Examples/Book-Examples/).

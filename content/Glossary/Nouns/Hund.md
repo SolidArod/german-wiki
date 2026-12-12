@@ -1,7 +1,7 @@
 ﻿---
 title: der Hund
 tags:
-  - vocabulary
+  - nouns
   - animals
   - A1
 gender: der
