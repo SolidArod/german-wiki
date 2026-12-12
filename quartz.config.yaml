@@ -1,4 +1,4 @@
-# yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
+﻿# yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
   pageTitle: "German Study Wiki"
   pageTitleSuffix: ""
@@ -9,6 +9,7 @@ configuration:
   locale: en-US
   baseUrl: "solidarod.github.io/german-wiki"
   ignorePatterns:
+  - "_templates"
     - private
     - templates
     - .obsidian
@@ -274,3 +275,5 @@ layout:
         right: []
     canvas: {}
     bases: {}
+
+
