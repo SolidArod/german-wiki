@@ -6,3 +6,6 @@ Rules for how German sentences fit together—explained in simple German first w
 
 ## Subsections
 - [Cases (Kasus)](./Cases/index.md) — *Nominativ*, *Akkusativ*, *Dativ*, and *Genitiv*
+
+## Entries
+- [[Prepositions|Prepositions (Präpositionen)]]

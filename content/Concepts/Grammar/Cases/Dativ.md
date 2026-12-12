@@ -11,7 +11,7 @@ tags:
 ---
 
 ## Einfache Erklärung (Deutsch)
-Der **Dativ** zeigt oft den **Empfänger** (*Wem?* — z. B. *Ich gebe **dem** Freund das Buch*) oder folgt direkt nach bestimmten Präpositionen wie [[mit]], *zu*, *bei* oder *nach*.
+Der **Dativ** zeigt oft den **Empfänger** (*Wem?* — z. B. *Ich gebe **dem** Freund das Buch*) oder folgt direkt nach bestimmten [[Prepositions|Präpositionen]] wie [[mit]], *zu*, *bei* oder *nach*.
 
 ## Artikel im Dativ
 > [!abstract]+ Artikel-Tabelle

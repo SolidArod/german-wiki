@@ -11,7 +11,7 @@ tags:
 ---
 
 ## Einfache Erklärung (Deutsch)
-Mit dem Fragewort **wer** fragt man nach einer **Person** (im Nominativ). Man möchte wissen: *Welche Person macht etwas oder ist da?*
+[[mit|Mit]] dem Fragewort **wer** fragt man nach einer **Person** (im Nominativ). Man möchte wissen: *Welche Person macht etwas oder ist da?*
 
 ## Fälle (Kasus)
 > [!abstract]+ Deklination von „wer“
@@ -19,7 +19,7 @@ Mit dem Fragewort **wer** fragt man nach einer **Person** (im Nominativ). Man m�
 > | :--- | :--- | :--- |
 > | Nominativ | **wer** | **Wer** ist das? |
 > | [[Akkusativ]] | **wen** | **Wen** siehst du? |
-> | Dativ | **wem** | **Wem** gehört das Buch? |
+> | [[Dativ|Dativ]] | **wem** | **Wem** gehört das Buch? |
 > | Genitiv | **wessen** | **Wessen** Hund ist das? |
 
 ## Beispiele
