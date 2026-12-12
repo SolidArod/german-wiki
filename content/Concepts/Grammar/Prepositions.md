@@ -15,7 +15,7 @@ tags:
 ---
 
 ## Einfache Erklärung (Deutsch)
-**Präpositionen** sind kleine Wörter (zum Beispiel *mit, in, auf, für, zu*), die vor einem Nomen oder Pronomen stehen. Sie zeigen einen **Ort**, eine **Zeit**, eine **Richtung** oder eine **Beziehung** an und bestimmen immer den **Fall (Kasus)** des Nomens danach.
+**Präpositionen** sind kleine Wörter (zum Beispiel *[[mit]], in, auf, für, zu*), die vor einem Nomen oder Pronomen stehen. Sie zeigen einen **Ort**, eine **Zeit**, eine **Richtung** oder eine **Beziehung** an und bestimmen immer den **Fall (Kasus)** des Nomens danach.
 
 ## Aussprache
 > [!info]+ Phonetik & Audio

@@ -8,4 +8,4 @@ Rules for how German sentences fit together—explained in simple German first w
 - [Articles](./Articles/index.md)
 - [Cases (Kasus)](./Cases/index.md)
 ## Entries
-- [[Prepositions|Prepositions (Präpositionen)]]
+- [[Prepositions|Präpositionen (Prepositions)]]
