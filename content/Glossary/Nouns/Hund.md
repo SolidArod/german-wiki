@@ -24,7 +24,7 @@ Ein **Hund** ist ein beliebtes Haustier [[mit]] vier Beinen und einem Schwanz. E
 ## Beispiele
 > [!example]+ Beispielsätze
 > - *Der **Hund** schläft auf dem Sofa.*
-> - *Ich habe einen **Hund**.*
+> - *Ich [[haben|habe]] einen **Hund**.*
 
 ## Verwandte Themen
 - [[Akkusativ]], [[haben]]

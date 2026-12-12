@@ -25,7 +25,7 @@ tags:
 ## Beispiele
 > [!example]+ Beispielsätze
 > - ***Wer** kommt heute zur Party?* – *Anna und Lukas kommen.*
-> - ***Wer** hat einen [[Hund]]?*
+> - ***Wer** [[haben|hat]] einen [[Hund]]?*
 
 ## Verwandte Themen
 - [[Akkusativ]], [[haben]]

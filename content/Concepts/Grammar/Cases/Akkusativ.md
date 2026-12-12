@@ -17,14 +17,14 @@ Der **Akkusativ** zeigt, **wen** oder **was** man meint. Nach vielen Verben wie 
 > [!abstract]+ Artikel-Tabelle
 > | Genus | Bestimmt | Unbestimmt | Beispiel |
 > | :--- | :--- | :--- | :--- |
-> | Maskulin | **den** | **einen** | Ich habe **einen** [[Hund]]. |
+> | Maskulin | **den** | **einen** | Ich [[haben|habe]] **einen** [[Hund]]. |
 > | Feminin | die | eine | Sie liest **eine** Zeitung. |
 > | Neutrum | das | ein | Wir kaufen **ein** Buch. |
 > | Plural | die | — | Er sieht **die** Kinder. |
 
 ## Typische Fehler
 > [!warning]- Typische Fehler anzeigen
-> - Nicht sagen: *„Ich habe ein Hund.“* → Richtig: *„Ich habe **einen** Hund.“*
+> - Nicht sagen: *„Ich [[haben|habe]] ein Hund.“* → Richtig: *„Ich [[haben|habe]] **einen** Hund.“*
 
 ## Verwandte Themen
 - [[haben]], [[Hund]]
