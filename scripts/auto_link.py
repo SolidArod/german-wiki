@@ -41,7 +41,7 @@ def parse_frontmatter(text: str):
     return title, aliases, fm_raw, body
 
 def build_term_map():
-    """Build {lowercase_term: (slug, canonical_display)} sorted longest-first."""
+    """Build [(term_lower, slug)] sorted longest-first."""
     terms = {}
     for root, dirs, _ in os.walk(CONTENT_DIR):
         dirs[:] = [d for d in dirs if d not in IGNORE_DIRS]
@@ -56,7 +56,6 @@ def build_term_map():
             candidates = set()
             if title:
                 candidates.add(title)
-                # Strip German definite article prefix (e.g. "der Hund" -> also match "Hund")
                 for art in ("der ", "die ", "das "):
                     if title.lower().startswith(art) and len(title) > len(art) + 1:
                         candidates.add(title[len(art):].strip())
@@ -70,12 +69,35 @@ def build_term_map():
                     continue
                 terms[clean.lower()] = (slug, clean)
 
-    # Sort longest terms first so multi-word phrases match before single words
     return sorted(terms.items(), key=lambda item: len(item[0]), reverse=True)
 
-def link_line(line: str, current_slug: str, sorted_terms, linked_slugs: set) -> str:
-    """Safely replace first unlinked occurrence per slug on a single prose line."""
-    # Skip headings, navigation bars, horizontal rules, and blank lines
+def link_segment(segment: str, current_slug: str, sorted_terms, is_table_row: bool) -> str:
+    """Recursively split around newly created wikilinks so every occurrence is linked safely without nesting."""
+    if not segment.strip():
+        return segment
+
+    for term_lower, (slug, canonical) in sorted_terms:
+        if slug.lower() == current_slug.lower():
+            continue
+        # Capitalized German nouns stay case-sensitive; lowercase words match any sentence capitalization (e.g. mit / Mit)
+        flags = 0 if canonical[0].isupper() else re.IGNORECASE
+        word_re = re.compile(rf"(?<![\wÄÖÜäöüß])({re.escape(term_lower)})(?![\wÄÖÜäöüß])", flags)
+        match = word_re.search(segment)
+        if match:
+            matched = match.group(1)
+            if matched == slug:
+                link_str = f"[[{slug}]]"
+            else:
+                sep = r"\|" if is_table_row else "|"
+                link_str = f"[[{slug}{sep}{matched}]]"
+
+            before = link_segment(segment[:match.start()], current_slug, sorted_terms, is_table_row)
+            after = link_segment(segment[match.end():], current_slug, sorted_terms, is_table_row)
+            return before + link_str + after
+
+    return segment
+
+def link_line(line: str, current_slug: str, sorted_terms) -> str:
     stripped = line.strip()
     if (
         not stripped
@@ -85,31 +107,13 @@ def link_line(line: str, current_slug: str, sorted_terms, linked_slugs: set) -> 
     ):
         return line
 
-    # Split line into protected segments (wikilinks, markdown links, inline code, HTML tags) and plain text
+    is_table_row = stripped.startswith("|")
+    # Protect existing [[wikilinks]], [md](links), `code`, and <tags>
     token_pattern = re.compile(r"(\[\[.*?\]\]|\[.*?\]\(.*?\)|`[^`]+`|<[^>]+>)")
     parts = token_pattern.split(line)
 
     for i in range(0, len(parts), 2):
-        segment = parts[i]
-        if not segment.strip():
-            continue
-        for term_lower, (slug, _) in sorted_terms:
-            if slug.lower() == current_slug.lower() or slug in linked_slugs:
-                continue
-            # Match whole word; case-sensitive for capitalized German nouns, case-insensitive for lowercase words
-            flags = 0 if term_lower[0].isupper() else re.IGNORECASE
-            word_re = re.compile(rf"(?<![\wÄÖÜäöüß])({re.escape(term_lower)})(?![\wÄÖÜäöüß])", flags)
-            if word_re.search(segment):
-                is_table_row = stripped.startswith("|")
-                def _fmt(m, s=slug, tbl=is_table_row):
-                    matched = m.group(1)
-                    if matched == s:
-                        return f"[[{s}]]"
-                    sep = r"\|" if tbl else "|"
-                    return f"[[{s}{sep}{matched}]]"
-                segment = word_re.sub(_fmt, segment, count=1)
-                linked_slugs.add(slug)
-        parts[i] = segment
+        parts[i] = link_segment(parts[i], current_slug, sorted_terms, is_table_row)
 
     return "".join(parts)
 
@@ -117,10 +121,6 @@ def process_note(md_path: Path, sorted_terms):
     text = md_path.read_text(encoding="utf-8")
     _, _, fm_raw, body = parse_frontmatter(text)
     current_slug = md_path.stem
-
-    # Track slugs already linked anywhere in the note so we never duplicate links
-    existing_links = re.findall(r"\[\[([^|\]]+)", body)
-    linked_slugs = {lnk.split("#")[0].strip() for lnk in existing_links}
 
     out_lines = []
     in_related_section = False
@@ -135,7 +135,7 @@ def process_note(md_path: Path, sorted_terms):
         if in_related_section:
             out_lines.append(line)
         else:
-            out_lines.append(link_line(line, current_slug, sorted_terms, linked_slugs))
+            out_lines.append(link_line(line, current_slug, sorted_terms))
 
     new_text = fm_raw + "\n".join(out_lines)
     if text.endswith("\n") and not new_text.endswith("\n"):

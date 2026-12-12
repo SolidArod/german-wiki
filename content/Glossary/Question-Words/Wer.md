@@ -11,7 +11,7 @@ tags:
 ---
 
 ## Einfache Erklärung (Deutsch)
-[[mit]] dem Fragewort **wer** fragt man nach einer **Person** (im Nominativ). Man möchte wissen: *Welche Person macht etwas oder ist da?*
+[[mit|Mit]] dem Fragewort **wer** fragt man nach einer **Person** (im Nominativ). Man möchte wissen: *Welche Person macht etwas oder ist da?*
 
 ## Fälle (Kasus)
 > [!abstract]+ Deklination von „wer“
