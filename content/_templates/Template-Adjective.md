@@ -8,12 +8,18 @@ tags:
 opposite: ""
 ---
 
-**Schnellnavigation:** [[#Einfache Erklärung (Deutsch)]] • [[#Steigerung & Gegenteil]] • [[#Beispiele]] • [[#Bedeutung (Englisch)]]
+**Schnellnavigation:** [[#Einfache Erklärung (Deutsch)]] • [[#Aussprache]] • [[#Steigerung & Gegenteil]] • [[#Beispiele]] • [[#Wortfamilie & Herkunft]] • [[#Bedeutung (Englisch)]]
 
 ---
 
 ## Einfache Erklärung (Deutsch)
 
+
+## Aussprache
+> [!info]+ Phonetik & Audio
+> - **IPA:** `/.../`
+> - **Silben:** **...**
+> - **Audio:** [Auf dict.cc anhören](https://www.dict.cc/?s={{title}})
 
 ## Steigerung & Gegenteil
 > [!abstract]+ Formen & Details
@@ -26,6 +32,11 @@ opposite: ""
 > [!example]+ Beispielsätze
 > - **
 
+## Wortfamilie & Herkunft
+> [!note]- Wortfamilie & Etymologie anzeigen
+> - **Wortfamilie:** 
+> - **Herkunft:** 
+
 ## Verwandte Themen
 - 
 
@@ -34,4 +45,5 @@ opposite: ""
 ## Bedeutung (Englisch)
 > [!tip]- Englische Übersetzung anzeigen (Tippen zum Öffnen)
 > - **English:** 
-> - **Notes:** 
+> - **Pronunciation Breakdown:** 
+> - **Etymology & Cognate:** 
