@@ -9,12 +9,18 @@ auxiliary: haben
 separable: false
 ---
 
-**Schnellnavigation:** [[#Einfache Erklärung (Deutsch)]] • [[#Konjugation (Präsens)]] • [[#Vergangenheit]] • [[#Beispiele]] • [[#Bedeutung (Englisch)]]
+**Schnellnavigation:** [[#Einfache Erklärung (Deutsch)]] • [[#Aussprache]] • [[#Konjugation (Präsens)]] • [[#Vergangenheit]] • [[#Beispiele]] • [[#Wortfamilie & Herkunft]] • [[#Bedeutung (Englisch)]]
 
 ---
 
 ## Einfache Erklärung (Deutsch)
 
+
+## Aussprache
+> [!info]+ Phonetik & Audio
+> - **IPA:** `/.../`
+> - **Silben:** **...**
+> - **Audio:** [Auf dict.cc anhören](https://www.dict.cc/?s={{title}})
 
 ## Konjugation (Präsens)
 > [!abstract]+ Präsens-Tabelle
@@ -36,6 +42,11 @@ separable: false
 > [!example]+ Beispielsätze
 > - **
 
+## Wortfamilie & Herkunft
+> [!note]- Wortfamilie & Etymologie anzeigen
+> - **Wortfamilie:** 
+> - **Herkunft:** 
+
 ## Verwandte Themen
 - 
 
@@ -44,4 +55,6 @@ separable: false
 ## Bedeutung (Englisch)
 > [!tip]- Englische Übersetzung anzeigen (Tippen zum Öffnen)
 > - **English:** 
+> - **Pronunciation Breakdown:** 
 > - **Case Governed:** 
+> - **Etymology & Cognate:** 
