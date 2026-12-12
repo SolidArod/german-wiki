@@ -15,7 +15,7 @@ tags:
 ---
 
 ## Einfache Erklärung (Deutsch)
-Der **Dativ** (auch **3. Fall** oder **Wem-Fall**) zeigt das **indirekte Objekt** im Satz – also meist den **Empfänger** einer Handlung (*Wem gebe ich etwas?*). Man fragt danach mit **„Wem?“**. Im Dativ ändern sich **alle Artikel** (*der → dem*, *die → der*, *das → dem*, *die (Plural) → den + -n* am Nomen).
+Der **Dativ** (auch **3. Fall** oder **[[Wer|Wem]]-Fall**) zeigt das **indirekte Objekt** im Satz – also meist den **Empfänger** einer Handlung (*[[Wer|Wem]] gebe ich etwas?*). Man fragt danach [[mit]] **„[[Wer|Wem]]?“**. Im Dativ ändern sich **alle Artikel** (*der → dem*, *die → der*, *das → dem*, *die (Plural) → den + -n* am Nomen).
 
 ## Aussprache
 > [!info]+ Phonetik & Audio
@@ -25,7 +25,7 @@ Der **Dativ** (auch **3. Fall** oder **Wem-Fall**) zeigt das **indirekte Objekt*
 
 ## Artikel im Dativ
 > [!abstract]+ Formen (Nominativ → Dativ)
-> | Genus / Numerus | Bestimmter Artikel | Unbestimmter Artikel | Negation |
+> | Genus / Numerus | [[Bestimmt|Bestimmter Artikel]] | Unbestimmter Artikel | Negation |
 > | :--- | :--- | :--- | :--- |
 > | **Maskulin** (*der*) | **dem** | **einem** | **keinem** |
 > | **Feminin** (*die*) | **der** | **einer** | **keiner** |
@@ -40,14 +40,14 @@ Der **Dativ** (auch **3. Fall** oder **Wem-Fall**) zeigt das **indirekte Objekt*
 
 ## Beispiele
 > [!example]+ Beispielsätze
-> - *Ich gehe [[mit]] **dem** [[Hund]] spazieren.* (Präposition *mit* + Dativ)
+> - *Ich gehe [[mit]] **dem** [[Hund]] spazieren.* (Präposition *[[mit]]* + Dativ)
 > - *[[wer|Wem]] hilfst du? – Ich helfe **der** Frau.* (Dativ-Verb *helfen*)
-> - *Wir spielen mit **den** Kindern.* (Plural Dativ: *den* + *-n*)
+> - *Wir spielen [[mit]] **den** Kindern.* (Plural Dativ: *den* + *-n*)
 
 ## Herkunft & Begriffe
 > [!note]- Wort- & Begriffsherkunft anzeigen
-> - **Wort- & Begriffsherkunft:** Vom lateinischen *casus dativus* („der Fall des Gebens“, aus *dare* = „geben“), weil der Dativ typischerweise den Empfänger bezeichnet, dem man etwas gibt. Auf Deutsch nennt man ihn auch **Wem-Fall**, weil man mit *„Wem?“* danach fragt.
-> - **Verwandte Begriffe:** Nominativ (1. Fall / Wer-Fall), [[Akkusativ]] (4. Fall / Wen-Fall), Genitiv (2. Fall / Wessen-Fall)
+> - **Wort- & Begriffsherkunft:** Vom lateinischen *casus dativus* („der Fall des Gebens“, aus *dare* = „geben“), weil der Dativ typischerweise den Empfänger bezeichnet, dem man etwas gibt. Auf Deutsch nennt man ihn auch **[[Wer|Wem]]-Fall**, weil man [[mit]] *„[[Wer|Wem]]?“* danach fragt.
+> - **Verwandte Begriffe:** Nominativ (1. Fall / [[Wer]]-Fall), [[Akkusativ]] ([[Akkusativ|4. Fall]] / [[Wer|Wen]]-Fall), Genitiv (2. Fall / [[Wer|Wessen]]-Fall)
 
 ## Verwandte Themen
 - [[Akkusativ]], [[Bestimmt]], [[Prepositions]], [[mit]], [[Hund]], [[wer]]

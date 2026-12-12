@@ -6,4 +6,4 @@ German grammatical cases (*Nominativ*, *Akkusativ*, *Dativ*, *Genitiv*)—how ar
 
 ## Entries
 - [[Akkusativ|Akkusativ (4. Fall)]]
-- [[Dativ]]
+- [[Dativ|Dativ (3. Fall)]]

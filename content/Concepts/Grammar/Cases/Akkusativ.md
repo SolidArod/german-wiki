@@ -46,7 +46,7 @@ Der **Akkusativ** (auch **4. Fall** oder **[[Wer|Wen]]-Fall**) zeigt das **direk
 ## Herkunft & Begriffe
 > [!note]- Wort- & Begriffsherkunft anzeigen
 > - **Wort- & Begriffsherkunft:** Vom lateinischen *casus accusativus* („der die Ursache / das Ziel anzeigende Fall“, aus *accusare* = „anklagen / als Grund nennen“; eine römische Übersetzung des griechischen *aitiatikē ptōsis*). Auf Deutsch nennt man ihn auch **[[Wer|Wen]]-Fall**, weil man [[mit]] *„[[Wer|Wen]] oder was?“* danach fragt.
-> - **Verwandte Begriffe:** Nominativ (1. Fall / Wer-Fall), [[Dativ]] (3. Fall / [[Wer|Wem]]-Fall), Genitiv (2. Fall / [[Wer|Wessen]]-Fall)
+> - **Verwandte Begriffe:** Nominativ (1. Fall / [[Wer]]-Fall), [[Dativ]] ([[Dativ|3. Fall]] / [[Wer|Wem]]-Fall), Genitiv (2. Fall / [[Wer|Wessen]]-Fall)
 
 ## Verwandte Themen
 - [[Dativ]], [[Bestimmt]], [[Prepositions]], [[haben]], [[Hund]], [[wer]]
