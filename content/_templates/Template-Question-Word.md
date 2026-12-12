@@ -8,12 +8,18 @@ tags:
   - A1
 ---
 
-**Schnellnavigation:** [[#Einfache Erklärung (Deutsch)]] • [[#Verwendung & Formen]] • [[#Beispiele]] • [[#Bedeutung (Englisch)]]
+**Schnellnavigation:** [[#Einfache Erklärung (Deutsch)]] • [[#Aussprache]] • [[#Verwendung & Formen]] • [[#Beispiele]] • [[#Wortfamilie & Herkunft]] • [[#Bedeutung (Englisch)]]
 
 ---
 
 ## Einfache Erklärung (Deutsch)
 
+
+## Aussprache
+> [!info]+ Phonetik & Audio
+> - **IPA:** `/.../`
+> - **Silben:** **...**
+> - **Audio:** [Auf dict.cc anhören](https://www.dict.cc/?s={{title}})
 
 ## Verwendung & Formen
 > [!abstract]+ Details
@@ -24,6 +30,11 @@ tags:
 > [!example]+ Beispielsätze
 > - **
 
+## Wortfamilie & Herkunft
+> [!note]- Wortfamilie & Etymologie anzeigen
+> - **Wortfamilie:** 
+> - **Herkunft:** 
+
 ## Verwandte Themen
 - 
 
@@ -32,4 +43,6 @@ tags:
 ## Bedeutung (Englisch)
 > [!tip]- Englische Übersetzung anzeigen (Tippen zum Öffnen)
 > - **English:** 
+> - **Pronunciation Breakdown:** 
 > - **Grammar Note:** 
+> - **Etymology & Cognate:** 
