@@ -1,6 +1,6 @@
 @use "./base.scss";
 
-// 1. Default internal links (Glossary words, Examples): subtle dotted underline + hover preview
+// 1. Individual vocabulary & example entries: subtle dotted underline + hover preview
 a.internal {
   background-color: transparent !important;
   padding: 0 !important;
@@ -20,9 +20,11 @@ a.internal {
   }
 }
 
-// 2. Links pointing to larger grammar/structural pages under Concepts/: classic blue link
+// 2. All Concepts pages + all folder index/hub pages (Glossary, Verbs, Examples, etc.): classic blue link
 a.internal[data-slug*="Concepts/" i],
-a.internal[href*="concepts/" i] {
+a.internal[href*="concepts/" i],
+a.internal[data-slug$="index" i],
+a.internal[href$="/"] {
   color: var(--secondary) !important;
   text-decoration: underline;
   text-decoration-style: solid;
