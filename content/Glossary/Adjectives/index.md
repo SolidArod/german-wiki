@@ -1,4 +1,4 @@
-﻿---
+---
 title: Adjectives (Adjektive)
 ---
 

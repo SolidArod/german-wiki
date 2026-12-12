@@ -1,4 +1,4 @@
-﻿---
+---
 title: "{{title}}"
 tags:
   - phrases
@@ -23,7 +23,7 @@ Erkläre die Redewendung hier auf sehr einfachem Deutsch (A1-Niveau).
 > - *Deutscher Beispielsatz hier.*
 
 ## Verwandte Themen
-- [[]]
+- [[Verwandtes-Thema]]
 
 ---
 

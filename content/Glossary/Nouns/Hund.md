@@ -1,4 +1,4 @@
-﻿---
+---
 title: der Hund
 tags:
   - nouns

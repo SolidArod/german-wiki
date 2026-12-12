@@ -1,4 +1,4 @@
-﻿---
+---
 title: Verbs (Verben)
 ---
 

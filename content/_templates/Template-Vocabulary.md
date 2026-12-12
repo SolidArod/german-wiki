@@ -1,4 +1,4 @@
-﻿---
+---
 title: "{{title}}"
 tags:
   - vocabulary
@@ -25,7 +25,7 @@ Erkläre das Wort hier auf sehr einfachem Deutsch (A1-Niveau).
 > - *Deutscher Beispielsatz hier.*
 
 ## Verwandte Themen
-- [[]]
+- [[Verwandtes-Thema]]
 
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 title: Sentences (Sätze)
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 title: "{{title}}"
 tags:
   - verb
@@ -35,7 +35,7 @@ Erkläre das Verb hier auf sehr einfachem Deutsch.
 > - *Deutscher Beispielsatz hier.*
 
 ## Verwandte Themen
-- [[]]
+- [[Verwandtes-Thema]]
 
 ---
 

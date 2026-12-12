@@ -1,4 +1,4 @@
-﻿---
+---
 title: "{{title}}"
 tags:
   - grammar
@@ -23,7 +23,7 @@ Erkläre die Regel hier mit sehr einfachen Wörtern.
 > - Achte auf...
 
 ## Verwandte Themen
-- [[]]
+- [[Verwandtes-Thema]]
 
 ---
 

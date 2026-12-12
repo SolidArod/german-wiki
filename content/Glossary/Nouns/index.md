@@ -1,4 +1,4 @@
-﻿---
+---
 title: Nouns (Nomen)
 ---
 

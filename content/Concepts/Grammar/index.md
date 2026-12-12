@@ -1,4 +1,4 @@
-﻿---
+---
 title: Grammar (Grammatik)
 ---
 
