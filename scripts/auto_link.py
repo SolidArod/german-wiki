@@ -123,16 +123,18 @@ def process_note(md_path: Path, sorted_terms):
     current_slug = md_path.stem
 
     out_lines = []
-    in_related_section = False
+    skip_section = False
     for line in body.splitlines():
-        if line.strip().startswith("## Verwandte Themen"):
-            in_related_section = True
+        stripped_h = line.strip()
+        if stripped_h.startswith("## "):
+            skip_section = (
+                stripped_h.startswith("## Verwandte Themen")
+                or "(Englisch)" in stripped_h
+            )
             out_lines.append(line)
             continue
-        if in_related_section and line.strip().startswith("## "):
-            in_related_section = False
 
-        if in_related_section:
+        if skip_section:
             out_lines.append(line)
         else:
             out_lines.append(link_line(line, current_slug, sorted_terms))
