@@ -7,12 +7,18 @@ tags:
   - A1
 ---
 
-**Schnellnavigation:** [[#Einfache Erklärung (Deutsch)]] • [[#Regeln & Tabelle]] • [[#Typische Fehler]] • [[#Erklärung (Englisch)]]
+**Schnellnavigation:** [[#Einfache Erklärung (Deutsch)]] • [[#Aussprache]] • [[#Regeln & Tabelle]] • [[#Typische Fehler]] • [[#Herkunft & Begriffe]] • [[#Erklärung (Englisch)]]
 
 ---
 
 ## Einfache Erklärung (Deutsch)
 
+
+## Aussprache
+> [!info]+ Phonetik & Audio
+> - **IPA:** `/.../`
+> - **Silben:** **...**
+> - **Audio:** [Auf dict.cc anhören](https://www.dict.cc/?s={{title}})
 
 ## Regeln & Tabelle
 > [!abstract]+ Übersicht
@@ -24,6 +30,11 @@ tags:
 > [!warning]- Typische Fehler anzeigen
 > - Nicht sagen: *„...“* → Richtig: *„...“*
 
+## Herkunft & Begriffe
+> [!note]- Wort- & Begriffsherkunft anzeigen
+> - **Begriffsherkunft:** 
+> - **Verwandte Begriffe:** 
+
 ## Verwandte Themen
 - 
 
@@ -32,3 +43,5 @@ tags:
 ## Erklärung (Englisch)
 > [!tip]- Englische Erklärung anzeigen (Tippen zum Öffnen)
 > - **English Summary:** 
+> - **Pronunciation Breakdown:** 
+> - **Etymology & Term Origin:** 
