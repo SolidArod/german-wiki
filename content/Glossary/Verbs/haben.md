@@ -18,7 +18,7 @@ auxiliary: haben
 separable: false
 ---
 
-**Schnellnavigation:** [[#Einfache Erklärung (Deutsch)]] • [[#Aussprache]] • [[#Konjugation (Präsens)]] • [[#Vergangenheit]] • [[#Beispiele]] • [[#Bedeutung (Englisch)]]
+**Schnellnavigation:** [[#Einfache Erklärung (Deutsch)]] • [[#Aussprache]] • [[#Konjugation (Präsens)]] • [[#Vergangenheit]] • [[#Beispiele]] • [[#Wortfamilie & Herkunft]] • [[#Bedeutung (Englisch)]]
 
 ---
 
@@ -52,8 +52,13 @@ Wenn du etwas **hast**, gehört es dir oder es ist bei dir. Zum Beispiel: Du has
 > - *Ich **habe** einen [[Hund]].*
 > - *Wir **haben** heute keine Zeit.*
 
+## Wortfamilie & Herkunft
+> [!note]- Wortfamilie & Etymologie anzeigen
+> - **Wortfamilie:** die Habe, das Guthaben, der Liebhaber, rechthaberisch
+> - **Herkunft:** Althochdeutsch *habēn* („halten, besitzen“).
+
 ## Verwandte Themen
-- [[Akkusativ]]
+- [[Akkusativ]], [[Hund]]
 
 ---
 
@@ -62,3 +67,4 @@ Wenn du etwas **hast**, gehört es dir oder es ist bei dir. Zum Beispiel: Du has
 > - **English:** to have
 > - **Pronunciation Breakdown:** **ha**·ben — `'ha'` like *"father"* (long *ah*); `'ben'` like *"open"* (soft, swallowed *n*)
 > - **Case Governed:** Always takes the accusative case (*Akkusativ*) for the direct object.
+> - **Etymology & Cognate:** Direct cognate with English **have** (from the Proto-Germanic root *habjaną* meaning "to hold/possess").
