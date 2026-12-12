@@ -15,7 +15,7 @@ tags:
 ---
 
 ## Einfache Erklärung (Deutsch)
-Der **Akkusativ** (auch **4. Fall** oder **Wen-Fall**) zeigt das **direkte Objekt** im Satz – also die Person oder Sache, mit der etwas gemacht wird. Man fragt danach mit **„Wen oder was?“** (zum Beispiel: *Wen siehst du? – Ich sehe **den Hund**.*). Nur bei **maskulinen** Nomen (*der* → *den*, *ein* → *einen*) ändert sich der Artikel!
+Der **Akkusativ** (auch **4. Fall** oder **[[Wer|Wen]]-Fall**) zeigt das **direkte Objekt** im Satz – also die Person oder Sache, [[mit]] der etwas gemacht wird. Man fragt danach [[mit]] **„[[Wer|Wen]] oder was?“** (zum Beispiel: *[[Wer|Wen]] siehst du? – Ich sehe **den Hund**.*). Nur bei **maskulinen** Nomen (*der* → *den*, *ein* → *einen*) ändert sich der Artikel!
 
 ## Aussprache
 > [!info]+ Phonetik & Audio
@@ -25,7 +25,7 @@ Der **Akkusativ** (auch **4. Fall** oder **Wen-Fall**) zeigt das **direkte Objek
 
 ## Artikel im Akkusativ
 > [!abstract]+ Formen (Nominativ → Akkusativ)
-> | Genus / Numerus | Bestimmter Artikel | Unbestimmter Artikel | Negation |
+> | Genus / Numerus | [[Bestimmt|Bestimmter Artikel]] | Unbestimmter Artikel | Negation |
 > | :--- | :--- | :--- | :--- |
 > | **Maskulin** (*der*) | **den** | **einen** | **keinen** |
 > | **Feminin** (*die*) | **die** | **eine** | **keine** |
@@ -39,14 +39,14 @@ Der **Akkusativ** (auch **4. Fall** oder **Wen-Fall**) zeigt das **direkte Objek
 
 ## Beispiele
 > [!example]+ Beispielsätze
-> - *Ich [[haben|habe]] **einen** [[Hund]].* (Was habe ich? → Maskulin: *ein* → **einen**)
+> - *Ich [[haben|habe]] **einen** [[Hund]].* (Was [[haben|habe]] ich? → Maskulin: *ein* → **einen**)
 > - *[[wer|Wen]] besuchst du morgen? – Ich besuche **den** Freund.*
 > - *Das Buch ist **für** **den** Lehrer.* (Präposition *für* + Akkusativ)
 
 ## Herkunft & Begriffe
 > [!note]- Wort- & Begriffsherkunft anzeigen
-> - **Wort- & Begriffsherkunft:** Vom lateinischen *casus accusativus* („der die Ursache / das Ziel anzeigende Fall“, aus *accusare* = „anklagen / als Grund nennen“; eine römische Übersetzung des griechischen *aitiatikē ptōsis*). Auf Deutsch nennt man ihn auch **Wen-Fall**, weil man mit *„Wen oder was?“* danach fragt.
-> - **Verwandte Begriffe:** Nominativ (1. Fall / Wer-Fall), [[Dativ]] (3. Fall / Wem-Fall), Genitiv (2. Fall / Wessen-Fall)
+> - **Wort- & Begriffsherkunft:** Vom lateinischen *casus accusativus* („der die Ursache / das Ziel anzeigende Fall“, aus *accusare* = „anklagen / als Grund nennen“; eine römische Übersetzung des griechischen *aitiatikē ptōsis*). Auf Deutsch nennt man ihn auch **[[Wer|Wen]]-Fall**, weil man [[mit]] *„[[Wer|Wen]] oder was?“* danach fragt.
+> - **Verwandte Begriffe:** Nominativ (1. Fall / Wer-Fall), [[Dativ]] (3. Fall / [[Wer|Wem]]-Fall), Genitiv (2. Fall / [[Wer|Wessen]]-Fall)
 
 ## Verwandte Themen
 - [[Dativ]], [[Bestimmt]], [[Prepositions]], [[haben]], [[Hund]], [[wer]]
