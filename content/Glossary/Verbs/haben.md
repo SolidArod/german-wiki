@@ -52,6 +52,11 @@ Wenn du etwas **hast**, gehört es dir oder es ist bei dir. Zum Beispiel: Du has
 > - *Ich **habe** einen [[Hund]].*
 > - *Wir **haben** heute keine Zeit.*
 
+
+> [!quote]- Beispielsätze aus anderen Artikeln
+> - *Ich [[haben|habe]] **einen** [[Hund]].* (Was [[haben|habe]] ich? → Maskulin: *ein* → **einen**) *(aus [[Akkusativ]])*
+> - ***Wer** [[haben|hat]] einen [[Hund]]?* *(aus [[Wer]])*
+
 ## Wortfamilie & Herkunft
 > [!note]- Wortfamilie & Etymologie anzeigen
 > - **Wortfamilie:** die Habe, das Guthaben, der Liebhaber, rechthaberisch

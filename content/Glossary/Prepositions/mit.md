@@ -34,6 +34,14 @@ Das Wort **mit** ist eine Präposition. Man benutzt es, wenn zwei Personen oder 
 > - *Fährst du **mit** dem Zug nach Frankfurt?*
 > - *Trinkst du deinen Kaffee **mit** Milch?*
 
+
+> [!quote]- Beispielsätze aus anderen Artikeln
+> - *Ich gehe [[mit]] **dem** [[Hund]] spazieren.* ([[Dativ]]) *(aus [[Bestimmt]])*
+> - *Ich gehe [[mit]] **dem** [[Hund]] spazieren.* (Präposition *[[mit]]* + Dativ) *(aus [[Dativ]])*
+> - *Wir spielen [[mit]] **den** Kindern.* (Plural Dativ: *den* + *-n*) *(aus [[Dativ]])*
+> - *Ich fahre **[[mit]]** dem Bus zur Arbeit.* ([[Dativ]]) *(aus [[Prepositions]])*
+> - *Ich gehe [[mit]] dem **Hund** im Park spazieren.* *(aus [[Hund]])*
+
 ## Wortfamilie & Herkunft
 > [!note]- Wortfamilie & Etymologie anzeigen
 > - **Wortfamilie:** miteinander, mitkommen, mitmachen, das Mitglied, das Mitleid, der Mitarbeiter

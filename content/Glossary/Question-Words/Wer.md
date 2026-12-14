@@ -37,6 +37,11 @@ tags:
 > - ***Wer** kommt heute zur Party?* – *Anna und Lukas kommen.*
 > - ***Wer** [[haben|hat]] einen [[Hund]]?*
 
+
+> [!quote]- Beispielsätze aus anderen Artikeln
+> - *[[wer|Wen]] besuchst du morgen? – Ich besuche **den** Freund.* *(aus [[Akkusativ]])*
+> - *[[wer|Wem]] hilfst du? – Ich helfe **der** Frau.* (Dativ-Verb *helfen*) *(aus [[Dativ]])*
+
 ## Wortfamilie & Herkunft
 > [!note]- Wortfamilie & Etymologie anzeigen
 > - **Wortfamilie:** wen, wem, wessen, irgendwer, wer auch immer

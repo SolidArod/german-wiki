@@ -16,3 +16,10 @@ The building blocks of German vocabulary, broken down by part of speech: [Verbs]
 
 ### [Examples](./Examples/index.md)
 German in real context—from everyday [Sentences](./Examples/Sentences/index.md) and [Phrases](./Examples/Sentences/Phrases/index.md) to breakdowns from [Videos](./Examples/Videos/index.md) and [Book Examples](./Examples/Book-Examples/index.md).
+
+## Wiki-Statistik
+> [!info]+ Aktueller Lernstand (Automatisch aktualisiert)
+> - **Wortschatz gesamt:** 4 Einträge • **Grammatik & Konzepte:** 5 Artikel
+> - **Nach Niveau (GER):** **A1:** 4
+> - **Nach Wortart:** **Präpositionen (Prepositions):** 1 • **Verben (Verbs):** 1 • **Nomen (Nouns):** 1 • **Fragewörter (Question Words):** 1
+> - **Genus-Verteilung (Nomen):** **der:** 1 (100%) • **die:** 0 (0%) • **das:** 0 (0%)

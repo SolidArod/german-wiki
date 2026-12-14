@@ -35,6 +35,17 @@ Ein **Hund** ist ein beliebtes Haustier [[mit]] vier Beinen. Er bellt (*„wuff�
 > - *Der **Hund** schläft auf dem Sofa.*
 > - *Ich gehe [[mit]] dem **Hund** im Park spazieren.*
 
+
+> [!quote]- Beispielsätze aus anderen Artikeln
+> - ***Der** [[Hund]] schläft auf dem Sofa.* (Nominativ) *(aus [[Bestimmt]])*
+> - *Ich sehe **den** [[Hund]] im Park.* ([[Akkusativ]]) *(aus [[Bestimmt]])*
+> - *Ich gehe [[mit]] **dem** [[Hund]] spazieren.* ([[Dativ]]) *(aus [[Bestimmt]])*
+> - *Ich [[haben|habe]] **einen** [[Hund]].* (Was [[haben|habe]] ich? → Maskulin: *ein* → **einen**) *(aus [[Akkusativ]])*
+> - *Ich gehe [[mit]] **dem** [[Hund]] spazieren.* (Präposition *[[mit]]* + Dativ) *(aus [[Dativ]])*
+> - *Ich gehe **mit** dem [[Hund]] im Park spazieren.* *(aus [[mit]])*
+> - ***Wer** [[haben|hat]] einen [[Hund]]?* *(aus [[Wer]])*
+> - *Ich **habe** einen [[Hund]].* *(aus [[haben]])*
+
 ## Wortfamilie & Herkunft
 > [!note]- Wortfamilie & Etymologie anzeigen
 > - **Wortfamilie:** der Hundesport, die Hundehütte, hundeelend, das Hündchen
