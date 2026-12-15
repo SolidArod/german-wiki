@@ -30,7 +30,7 @@ tags:
 > | **Akkusativ-Präpositionen** | Immer [[Akkusativ]] | für, um, durch, gegen, ohne, bis |
 > | **Dativ-Präpositionen** | Immer [[Dativ]] | aus, bei, [[mit]], nach, seit, von, zu |
 > | **Wechselpräpositionen** | Wo? → [[Dativ]] / Wohin? → [[Akkusativ]] | in, an, auf, unter, über, vor, hinter, neben, zwischen |
-> | **Genitiv-Präpositionen** | Genitiv (oft Dativ im Alltag) | wegen, während, trotz, statt |
+> | **Genitiv-Präpositionen** | Genitiv (oft [[Dativ]] im Alltag) | wegen, während, trotz, statt |
 
 ## Beispiele
 > [!example]+ Beispielsätze

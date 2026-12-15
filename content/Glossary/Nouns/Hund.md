@@ -41,10 +41,10 @@ Ein **Hund** ist ein beliebtes Haustier [[mit]] vier Beinen. Er bellt (*„wuff�
 > - *Ich sehe **den** [[Hund]] im Park.* ([[Akkusativ]]) *(aus [[Bestimmt]])*
 > - *Ich gehe [[mit]] **dem** [[Hund]] spazieren.* ([[Dativ]]) *(aus [[Bestimmt]])*
 > - *Ich [[haben|habe]] **einen** [[Hund]].* (Was [[haben|habe]] ich? → Maskulin: *ein* → **einen**) *(aus [[Akkusativ]])*
-> - *Ich gehe [[mit]] **dem** [[Hund]] spazieren.* (Präposition *[[mit]]* + Dativ) *(aus [[Dativ]])*
-> - *Ich gehe **mit** dem [[Hund]] im Park spazieren.* *(aus [[mit]])*
-> - ***Wer** [[haben|hat]] einen [[Hund]]?* *(aus [[Wer]])*
-> - *Ich **habe** einen [[Hund]].* *(aus [[haben]])*
+> - *Ich gehe [[mit]] **dem** [[Hund]] spazieren.* ([[Prepositions|Präposition]] *[[mit]]* + [[Dativ]]) *(aus [[Dativ]])*
+> - *Ich gehe **[[mit]]** dem [[Hund]] im Park spazieren.* *(aus [[mit]])*
+> - ***[[Wer]]** [[haben|hat]] einen [[Hund]]?* *(aus [[Wer]])*
+> - *Ich **[[haben|habe]]** einen [[Hund]].* *(aus [[haben]])*
 
 ## Wortfamilie & Herkunft
 > [!note]- Wortfamilie & Etymologie anzeigen

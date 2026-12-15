@@ -15,7 +15,7 @@ tags:
 ---
 
 ## Einfache Erklärung (Deutsch)
-Die **bestimmten Artikel** sind **der** (maskulin), **die** (feminin), **das** (neutrum) und **die** (Plural). Man benutzt sie, wenn man über eine **konkrete, bekannte Person oder Sache** spricht (zum Beispiel: *[[Hund|der Hund]] von Anna*). Die Form ändert sich je nach Fall (Nominativ, Akkusativ, Dativ, Genitiv).
+Die **bestimmten Artikel** sind **der** (maskulin), **die** (feminin), **das** (neutrum) und **die** (Plural). Man benutzt sie, wenn man über eine **konkrete, bekannte Person oder Sache** spricht (zum Beispiel: *[[Hund|der Hund]] von Anna*). Die Form ändert sich je nach Fall (Nominativ, [[Akkusativ]], [[Dativ]], Genitiv).
 
 ## Aussprache
 > [!info]+ Phonetik & Audio
@@ -29,8 +29,8 @@ Die **bestimmten Artikel** sind **der** (maskulin), **die** (feminin), **das** (
 > | Kasus | Maskulin | Feminin | Neutrum | Plural |
 > | :--- | :--- | :--- | :--- | :--- |
 > | **Nominativ** | **der** | **die** | **das** | **die** |
-> | **Akkusativ** | **den** | **die** | **das** | **die** |
-> | **Dativ** | **dem** | **der** | **dem** | **den** (+ -n) |
+> | **[[Akkusativ]]** | **den** | **die** | **das** | **die** |
+> | **[[Dativ]]** | **dem** | **der** | **dem** | **den** (+ -n) |
 > | **Genitiv** | **des** (+ -s) | **der** | **des** (+ -s) | **der** |
 
 ## Beispiele

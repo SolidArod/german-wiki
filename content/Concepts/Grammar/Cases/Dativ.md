@@ -34,13 +34,13 @@ Der **Dativ** (auch **3. Fall** oder **[[Wer|Wem]]-Fall**) zeigt das **indirekte
 
 ## Wann benutzt man den Dativ?
 - **Als indirektes Objekt (Empfänger):** *geben, schenken, zeigen, sagen, schicken, kaufen* (*Ich gebe **dem** Kind einen Apfel.*)
-- **Nach Dativ-Verben (ohne Akkusativ):** *helfen, danken, gehören, gefallen, schmecken, antworten*
+- **Nach Dativ-Verben (ohne [[Akkusativ]]):** *helfen, danken, gehören, gefallen, schmecken, antworten*
 - **Nach Dativ-Präpositionen:** *aus, bei, [[mit]], nach, seit, von, zu*
 - **Bei Wechselpräpositionen auf die Frage „Wo?“:** *in, an, auf, unter, über, vor, hinter, neben, zwischen* (Position ohne Richtungswechsel)
 
 ## Beispiele
 > [!example]+ Beispielsätze
-> - *Ich gehe [[mit]] **dem** [[Hund]] spazieren.* (Präposition *[[mit]]* + Dativ)
+> - *Ich gehe [[mit]] **dem** [[Hund]] spazieren.* ([[Prepositions|Präposition]] *[[mit]]* + Dativ)
 > - *[[wer|Wem]] hilfst du? – Ich helfe **der** Frau.* (Dativ-Verb *helfen*)
 > - *Wir spielen [[mit]] **den** Kindern.* (Plural Dativ: *den* + *-n*)
 

@@ -15,7 +15,7 @@ tags:
 ---
 
 ## Einfache Erklärung (Deutsch)
-Der **Akkusativ** (auch **4. Fall** oder **[[Wer|Wen]]-Fall**) zeigt das **direkte Objekt** im Satz – also die Person oder Sache, [[mit]] der etwas gemacht wird. Man fragt danach [[mit]] **„[[Wer|Wen]] oder was?“** (zum Beispiel: *[[Wer|Wen]] siehst du? – Ich sehe **den Hund**.*). Nur bei **maskulinen** Nomen (*der* → *den*, *ein* → *einen*) ändert sich der Artikel!
+Der **Akkusativ** (auch **4. Fall** oder **[[Wer|Wen]]-Fall**) zeigt das **direkte Objekt** im Satz – also die Person oder Sache, [[mit]] der etwas gemacht wird. Man fragt danach [[mit]] **„[[Wer|Wen]] oder was?“** (zum Beispiel: *[[Wer|Wen]] siehst du? – Ich sehe **den [[Hund]]**.*). Nur bei **maskulinen** Nomen (*der* → *den*, *ein* → *einen*) ändert sich der Artikel!
 
 ## Aussprache
 > [!info]+ Phonetik & Audio
@@ -41,7 +41,7 @@ Der **Akkusativ** (auch **4. Fall** oder **[[Wer|Wen]]-Fall**) zeigt das **direk
 > [!example]+ Beispielsätze
 > - *Ich [[haben|habe]] **einen** [[Hund]].* (Was [[haben|habe]] ich? → Maskulin: *ein* → **einen**)
 > - *[[wer|Wen]] besuchst du morgen? – Ich besuche **den** Freund.*
-> - *Das Buch ist **für** **den** Lehrer.* (Präposition *für* + Akkusativ)
+> - *Das Buch ist **für** **den** Lehrer.* ([[Prepositions|Präposition]] *für* + Akkusativ)
 
 ## Herkunft & Begriffe
 > [!note]- Wort- & Begriffsherkunft anzeigen

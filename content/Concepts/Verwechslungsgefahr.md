@@ -16,7 +16,7 @@ tags:
 ---
 
 ## Einfache Erklärung (Deutsch)
-Im Deutschen gibt es viele Wörter, die **fast gleich aussehen oder klingen**, aber eine **ganz andere Bedeutung** haben. Oft macht ein einziger **Umlaut** (*u* vs. *ü*) oder ein kleiner Buchstabe (*seit* vs. *seid*) den Unterschied.
+Im Deutschen gibt es viele Wörter, die **fast gleich aussehen oder klingen**, aber eine **ganz andere Bedeutung** [[haben]]. Oft macht ein einziger **Umlaut** (*u* vs. *ü*) oder ein kleiner Buchstabe (*seit* vs. *seid*) den Unterschied.
 
 ## Umlaut-Paare (a/ä, o/ö, u/ü)
 > [!abstract]+ Ein kleiner Punkt verändert alles
@@ -31,9 +31,9 @@ Im Deutschen gibt es viele Wörter, die **fast gleich aussehen oder klingen**, a
 > [!warning]+ Gleiche Aussprache, andere Schreibweise
 > | Wort 1 | Wort 2 | Merkhilfe & Beispiel |
 > | :--- | :--- | :--- |
-> | **seit** (Zeit) | **seid** (Verb *sein*) | **seit** mit **t** = **T**ime (*Ich lerne **seit** zwei Monaten Deutsch.*)<br>**seid** mit **d** = ihr **seid** (*Ihr **seid** sehr nett.*) |
+> | **seit** (Zeit) | **seid** (Verb *sein*) | **seit** [[mit]] **t** = **T**ime (*Ich lerne **seit** zwei Monaten Deutsch.*)<br>**seid** [[mit]] **d** = ihr **seid** (*Ihr **seid** sehr nett.*) |
 > | **das** (Artikel / Pronomen) | **dass** (Konjunktion) | Kann man es durch *dieses* oder *welches* ersetzen? → **das**.<br>Leitet es einen Nebensatz ein? → **dass** (*Ich weiß, **dass** du kommst.*) |
-> | **wieder** (noch einmal) | **wider** (gegen) | **wieder** mit **ie** = wiederholen (*Bis morgen, wir sehen uns **wieder**!*)<br>**wider** mit **i** = Widerstand (*Widerstand leisten*) |
+> | **wieder** (noch einmal) | **wider** (gegen) | **wieder** [[mit]] **ie** = wiederholen (*Bis morgen, wir sehen uns **wieder**!*)<br>**wider** [[mit]] **i** = Widerstand (*Widerstand leisten*) |
 
 ## Ähnliche Bedeutung & Grammatik
 > [!info]+ Häufige Verwechslungen
@@ -41,7 +41,7 @@ Im Deutschen gibt es viele Wörter, die **fast gleich aussehen oder klingen**, a
 > | :--- | :--- | :--- |
 > | **kennen** vs. **wissen** | **kennen** + Nomen/Person (vertraut sein)<br>**wissen** + Nebensatz/Fakt (*dass, was, wo*) | *Ich **kenne** Berlin.* / *Ich **kenne** deinen [[Hund]].*<br>*Ich **weiß**, wo Berlin liegt.* |
 > | **vor** vs. **für** | **vor** = Ort (davor) oder Zeit (früher)<br>**für** = Empfänger / Zweck (+ [[Akkusativ]]) | *Ich stehe **vor** dem Haus.*<br>*Das Geschenk ist **für** dich.* |
-> | **[[wer\|wen]]** vs. **[[wer\|wem]]** | **wen** = [[Akkusativ]] (4. Fall)<br>**wem** = [[Dativ]] (3. Fall) | ***Wen** siehst du?* (Ich sehe **den** Mann.)<br>***Wem** hilfst du?* (Ich helfe **dem** Mann.) |
+> | **[[wer\|wen]]** vs. **[[wer\|wem]]** | **[[Wer|wen]]** = [[Akkusativ]] ([[Akkusativ|4. Fall]])<br>**[[Wer|wem]]** = [[Dativ]] ([[Dativ|3. Fall]]) | ***[[Wer|Wen]]** siehst du?* (Ich sehe **den** Mann.)<br>***[[Wer|Wem]]** hilfst du?* (Ich helfe **dem** Mann.) |
 
 ## Verwandte Themen
 - [[Akkusativ]], [[Dativ]], [[Prepositions]], [[wer]], [[Hund]]

@@ -23,7 +23,7 @@ separable: false
 ---
 
 ## Einfache Erklärung (Deutsch)
-Wenn du etwas **hast**, gehört es dir oder es ist bei dir. Zum Beispiel: Du hast ein Buch, Zeit oder einen Hund.
+Wenn du etwas **hast**, gehört es dir oder es ist bei dir. Zum Beispiel: Du hast ein Buch, Zeit oder einen [[Hund]].
 
 ## Aussprache
 > [!info]+ Phonetik & Audio
@@ -55,7 +55,7 @@ Wenn du etwas **hast**, gehört es dir oder es ist bei dir. Zum Beispiel: Du has
 
 > [!quote]- Beispielsätze aus anderen Artikeln
 > - *Ich [[haben|habe]] **einen** [[Hund]].* (Was [[haben|habe]] ich? → Maskulin: *ein* → **einen**) *(aus [[Akkusativ]])*
-> - ***Wer** [[haben|hat]] einen [[Hund]]?* *(aus [[Wer]])*
+> - ***[[Wer]]** [[haben|hat]] einen [[Hund]]?* *(aus [[Wer]])*
 
 ## Wortfamilie & Herkunft
 > [!note]- Wortfamilie & Etymologie anzeigen

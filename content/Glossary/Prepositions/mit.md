@@ -12,7 +12,7 @@ case: Dativ
 ---
 
 ## Einfache Erklärung (Deutsch)
-Das Wort **mit** ist eine Präposition. Man benutzt es, wenn zwei Personen oder Dinge zusammen sind oder wenn man ein Werkzeug oder Verkehrsmittel benutzt (zum Beispiel: *mit dem Bus* oder *mit einem Freund*).
+Das Wort **mit** ist eine [[Prepositions|Präposition]]. Man benutzt es, wenn zwei Personen oder Dinge zusammen sind oder wenn man ein Werkzeug oder Verkehrsmittel benutzt (zum Beispiel: *mit dem Bus* oder *mit einem Freund*).
 
 ## Aussprache
 > [!info]+ Phonetik & Audio
@@ -22,7 +22,7 @@ Das Wort **mit** ist eine Präposition. Man benutzt es, wenn zwei Personen oder 
 
 ## Grammatik & Kasus
 > [!abstract]+ Immer mit Dativ!
-> Nach **mit** steht das Nomen oder Pronomen **immer im Dativ**:
+> Nach **mit** steht das Nomen oder Pronomen **immer im [[Dativ]]**:
 > - **der** → **dem** (*mit **dem** [[Hund]]*)
 > - **die** → **der** (*mit **der** Frau*)
 > - **das** → **dem** (*mit **dem** Auto*)
@@ -37,10 +37,10 @@ Das Wort **mit** ist eine Präposition. Man benutzt es, wenn zwei Personen oder 
 
 > [!quote]- Beispielsätze aus anderen Artikeln
 > - *Ich gehe [[mit]] **dem** [[Hund]] spazieren.* ([[Dativ]]) *(aus [[Bestimmt]])*
-> - *Ich gehe [[mit]] **dem** [[Hund]] spazieren.* (Präposition *[[mit]]* + Dativ) *(aus [[Dativ]])*
-> - *Wir spielen [[mit]] **den** Kindern.* (Plural Dativ: *den* + *-n*) *(aus [[Dativ]])*
+> - *Ich gehe [[mit]] **dem** [[Hund]] spazieren.* ([[Prepositions|Präposition]] *[[mit]]* + [[Dativ]]) *(aus [[Dativ]])*
+> - *Wir spielen [[mit]] **den** Kindern.* (Plural [[Dativ]]: *den* + *-n*) *(aus [[Dativ]])*
 > - *Ich fahre **[[mit]]** dem Bus zur Arbeit.* ([[Dativ]]) *(aus [[Prepositions]])*
-> - *Ich gehe [[mit]] dem **Hund** im Park spazieren.* *(aus [[Hund]])*
+> - *Ich gehe [[mit]] dem **[[Hund]]** im Park spazieren.* *(aus [[Hund]])*
 
 ## Wortfamilie & Herkunft
 > [!note]- Wortfamilie & Etymologie anzeigen
