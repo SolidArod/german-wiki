@@ -6,6 +6,7 @@ tags:
   - question-words
   - W-Fragen
   - A1
+  - unfinished
 ---
 
 **Schnellnavigation:** [[#Einfache Erklärung (Deutsch)]] • [[#Aussprache]] • [[#Verwendung & Formen]] • [[#Beispiele]] • [[#Wortfamilie & Herkunft]] • [[#Bedeutung (Englisch)]] • [[#Quelle (Sources)]]

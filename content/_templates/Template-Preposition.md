@@ -5,6 +5,7 @@ aliases:
 tags:
   - prepositions
   - A1
+  - unfinished
 case: Dativ
 ---
 

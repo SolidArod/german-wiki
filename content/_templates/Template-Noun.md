@@ -1,12 +1,13 @@
 ---
-title: "der/die/das {{title}}"
+title: der/die/das {{title}}
 aliases:
   - 
 tags:
   - nouns
   - A1
+  - unfinished
 gender: der
-plural: die 
+plural: die
 ---
 
 **Schnellnavigation:** [[#Grammatik & Formen]] • [[#Einfache Erklärung (Deutsch)]] • [[#Aussprache]] • [[#Beispiele]] • [[#Wortfamilie & Herkunft]] • [[#Bedeutung (Englisch)]] • [[#Quelle (Sources)]]

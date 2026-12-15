@@ -5,6 +5,7 @@ source_url: ""
 tags:
   - examples
   - A1
+  - unfinished
 ---
 
 **Schnellnavigation:** [[#Originaltext / Zitat]] • [[#Wichtige Wörter & Grammatik]] • [[#Einfache Zusammenfassung (Deutsch)]] • [[#Übersetzung (Englisch)]] • [[#Quelle (Sources)]]

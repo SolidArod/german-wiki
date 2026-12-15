@@ -5,6 +5,7 @@ aliases:
 tags:
   - grammar
   - A1
+  - unfinished
 ---
 
 **Schnellnavigation:** [[#Einfache Erklärung (Deutsch)]] • [[#Aussprache]] • [[#Regeln & Tabelle]] • [[#Typische Fehler]] • [[#Herkunft & Begriffe]] • [[#Erklärung (Englisch)]] • [[#Quelle (Sources)]]

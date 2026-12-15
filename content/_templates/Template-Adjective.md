@@ -5,6 +5,7 @@ aliases:
 tags:
   - adjectives
   - A1
+  - unfinished
 opposite: ""
 ---
 

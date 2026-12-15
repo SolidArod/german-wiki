@@ -5,6 +5,7 @@ aliases:
 tags:
   - verb
   - A1
+  - unfinished
 auxiliary: haben
 separable: false
 ---

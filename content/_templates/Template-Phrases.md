@@ -5,6 +5,7 @@ aliases:
 tags:
   - phrases
   - A1
+  - unfinished
 register: Alltag
 ---
 
