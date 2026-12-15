@@ -7,7 +7,7 @@ tags:
   - A1
 ---
 
-**Schnellnavigation:** [[#Einfache Erklärung (Deutsch)]] • [[#Aussprache]] • [[#Regeln & Tabelle]] • [[#Typische Fehler]] • [[#Herkunft & Begriffe]] • [[#Erklärung (Englisch)]]
+**Schnellnavigation:** [[#Einfache Erklärung (Deutsch)]] • [[#Aussprache]] • [[#Regeln & Tabelle]] • [[#Typische Fehler]] • [[#Herkunft & Begriffe]] • [[#Erklärung (Englisch)]] • [[#Quelle (Sources)]]
 
 ---
 
@@ -45,3 +45,7 @@ tags:
 > - **English Summary:** 
 > - **Pronunciation Breakdown:** 
 > - **Etymology & Term Origin:** 
+
+## Quelle (Sources)
+> [!info]- Quelle (Sources)
+> - **Textbook:** Netzwerk neu A1.2 Kurs- und Übungsbuch; S. (Pg no)

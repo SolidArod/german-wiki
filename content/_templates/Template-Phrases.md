@@ -8,7 +8,7 @@ tags:
 register: Alltag
 ---
 
-**Schnellnavigation:** [[#Einfache Erklärung (Deutsch)]] • [[#Verwendung & Kontext]] • [[#Beispiele]] • [[#Bedeutung (Englisch)]]
+**Schnellnavigation:** [[#Einfache Erklärung (Deutsch)]] • [[#Verwendung & Kontext]] • [[#Beispiele]] • [[#Bedeutung (Englisch)]] • [[#Quelle (Sources)]]
 
 ---
 
@@ -33,3 +33,7 @@ register: Alltag
 > [!tip]- Englische Übersetzung anzeigen (Tippen zum Öffnen)
 > - **English:** 
 > - **Literal Meaning:** 
+
+## Quelle (Sources)
+> [!info]- Quelle (Sources)
+> - **Textbook:** Netzwerk neu A1.2 Kurs- und Übungsbuch; S. (Pg no)

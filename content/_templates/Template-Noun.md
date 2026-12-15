@@ -9,7 +9,7 @@ gender: der
 plural: die 
 ---
 
-**Schnellnavigation:** [[#Grammatik & Formen]] • [[#Einfache Erklärung (Deutsch)]] • [[#Aussprache]] • [[#Beispiele]] • [[#Wortfamilie & Herkunft]] • [[#Bedeutung (Englisch)]]
+**Schnellnavigation:** [[#Grammatik & Formen]] • [[#Einfache Erklärung (Deutsch)]] • [[#Aussprache]] • [[#Beispiele]] • [[#Wortfamilie & Herkunft]] • [[#Bedeutung (Englisch)]] • [[#Quelle (Sources)]]
 
 ---
 
@@ -47,3 +47,7 @@ plural: die
 > - **English:** 
 > - **Pronunciation Breakdown:** 
 > - **Etymology & Cognate:** 
+
+## Quelle (Sources)
+> [!info]- Quelle (Sources)
+> - **Textbook:** Netzwerk neu A1.2 Kurs- und Übungsbuch; S. (Pg no)

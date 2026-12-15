@@ -8,7 +8,7 @@ tags:
 opposite: ""
 ---
 
-**Schnellnavigation:** [[#Einfache Erklärung (Deutsch)]] • [[#Aussprache]] • [[#Steigerung & Gegenteil]] • [[#Beispiele]] • [[#Wortfamilie & Herkunft]] • [[#Bedeutung (Englisch)]]
+**Schnellnavigation:** [[#Einfache Erklärung (Deutsch)]] • [[#Aussprache]] • [[#Steigerung & Gegenteil]] • [[#Beispiele]] • [[#Wortfamilie & Herkunft]] • [[#Bedeutung (Englisch)]] • [[#Quelle (Sources)]]
 
 ---
 
@@ -47,3 +47,7 @@ opposite: ""
 > - **English:** 
 > - **Pronunciation Breakdown:** 
 > - **Etymology & Cognate:** 
+
+## Quelle (Sources)
+> [!info]- Quelle (Sources)
+> - **Textbook:** Netzwerk neu A1.2 Kurs- und Übungsbuch; S. (Pg no)

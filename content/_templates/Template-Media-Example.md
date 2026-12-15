@@ -7,7 +7,7 @@ tags:
   - A1
 ---
 
-**Schnellnavigation:** [[#Originaltext / Zitat]] • [[#Wichtige Wörter & Grammatik]] • [[#Einfache Zusammenfassung (Deutsch)]] • [[#Übersetzung (Englisch)]]
+**Schnellnavigation:** [[#Originaltext / Zitat]] • [[#Wichtige Wörter & Grammatik]] • [[#Einfache Zusammenfassung (Deutsch)]] • [[#Übersetzung (Englisch)]] • [[#Quelle (Sources)]]
 
 ---
 
@@ -30,3 +30,7 @@ tags:
 > [!tip]- Englische Übersetzung anzeigen (Tippen zum Öffnen)
 > - **English Translation:** 
 > - **Context Notes:** 
+
+## Quelle (Sources)
+> [!info]- Quelle (Sources)
+> - **Textbook:** Netzwerk neu A1.2 Kurs- und Übungsbuch; S. (Pg no)

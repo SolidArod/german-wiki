@@ -9,7 +9,7 @@ auxiliary: haben
 separable: false
 ---
 
-**Schnellnavigation:** [[#Einfache Erklärung (Deutsch)]] • [[#Aussprache]] • [[#Konjugation (Präsens)]] • [[#Vergangenheit]] • [[#Beispiele]] • [[#Wortfamilie & Herkunft]] • [[#Bedeutung (Englisch)]]
+**Schnellnavigation:** [[#Einfache Erklärung (Deutsch)]] • [[#Aussprache]] • [[#Konjugation (Präsens)]] • [[#Vergangenheit]] • [[#Beispiele]] • [[#Wortfamilie & Herkunft]] • [[#Bedeutung (Englisch)]] • [[#Quelle (Sources)]]
 
 ---
 
@@ -58,3 +58,7 @@ separable: false
 > - **Pronunciation Breakdown:** 
 > - **Case Governed:** 
 > - **Etymology & Cognate:** 
+
+## Quelle (Sources)
+> [!info]- Quelle (Sources)
+> - **Textbook:** Netzwerk neu A1.2 Kurs- und Übungsbuch; S. (Pg no)
