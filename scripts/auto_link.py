@@ -130,7 +130,8 @@ def process_note(md_path: Path, sorted_terms):
             skip_section = (
                 stripped_h.startswith("## Verwandte Themen")
                 or stripped_h.startswith("## Aussprache")
-                or "(Englisch)" in stripped_h
+                or "(Englisch)" or
+"## Quelle" in stripped_h
             )
             out_lines.append(line)
             continue
