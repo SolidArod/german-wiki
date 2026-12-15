@@ -12,22 +12,33 @@ def parse_frontmatter(text: str) -> dict:
     if len(parts) < 3:
         return {}
     fm_lines = parts[1].splitlines()
-    data = {"title": "", "aliases": []}
-    in_aliases = False
+        data = {"title": "", "aliases": [], "tags": []}
+    in_list = False
+    current_key = ""
     for line in fm_lines:
         stripped = line.strip()
         if stripped.startswith("title:"):
-            in_aliases = False
+            in_list = False
             val = stripped.split(":", 1)[1].strip().strip('"').strip("'")
             data["title"] = val
         elif stripped.startswith("aliases:"):
-            in_aliases = True
-        elif in_aliases and stripped.startswith("-"):
-            alias = stripped[1:].strip().strip('"').strip("'")
-            if alias:
-                data["aliases"].append(alias)
+            in_list = True
+            current_key = "aliases"
+        elif stripped.startswith("tags:"):
+            in_list = True
+            current_key = "tags"
+            inline = stripped.split(":", 1)[1].strip()
+            if inline.startswith("[") and inline.endswith("]"):
+                data["tags"].extend(
+                    [t.strip().strip('"').strip("'") for t in inline[1:-1].split(",") if t.strip()]
+                )
+                in_list = False
+        elif in_list and stripped.startswith("-"):
+            item = stripped[1:].strip().strip('"').strip("'")
+            if item:
+                data[current_key].append(item)
         elif stripped and not stripped.startswith("#"):
-            in_aliases = False
+            in_list = False
     return data
 
 
@@ -60,8 +71,10 @@ def collect_all_terms() -> dict[str, dict]:
     for md_file in GLOSSARY_DIR.rglob("*.md"):
         if md_file.name.lower() == "index.md":
             continue
-        text = md_file.read_text(encoding="utf-8")
+                text = md_file.read_text(encoding="utf-8")
         fm = parse_frontmatter(text)
+        if "unfinished" in [t.lower() for t in fm.get("tags", [])]:
+            continue
         stem = md_file.stem
         headword = clean_headword(fm["title"]) if fm["title"] else stem
         forms = {stem, headword}
@@ -97,8 +110,10 @@ def main():
     for md_file in sorted(CONTENT_DIR.rglob("*.md")):
         if md_file.name.lower() == "index.md" or "_templates" in md_file.parts:
             continue
-        source_stem = md_file.stem
+                source_stem = md_file.stem
         text = md_file.read_text(encoding="utf-8")
+        if "unfinished" in [t.lower() for t in parse_frontmatter(text).get("tags", [])]:
+            continue
         examples = extract_examples(text)
         for ex in examples:
             plain = strip_wikilinks(ex)
