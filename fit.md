@@ -1,7 +1,9 @@
 ---
 title: fit
 aliases:
-  - 
+  - fitter
+  - fitte
+  - fittesten
 tags:
   - adjectives
   - A1
@@ -25,9 +27,9 @@ In guter Form für einen sportlich Wettkampf
 ## Steigerung & Gegenteil
 > [!abstract]+ Formen & Details
 > - **Positiv:** Fit
-> - **Komparativ:** 
-> - **Superlativ:** am 
-> - **Gegenteil (Antonym):** 
+> - **Komparativ:** fitter
+> - **Superlativ:** am fittesten
+> - **Gegenteil (Antonym):** unsportlich; krank; müde
 
 ## Beispiele
 > [!example]+ Beispielsätze
@@ -45,10 +47,12 @@ In guter Form für einen sportlich Wettkampf
 
 ## Bedeutung (Englisch)
 > [!tip]- Englische Übersetzung anzeigen (Tippen zum Öffnen)
-> - **English:** 
+> - **English:** fit
 > - **Pronunciation Breakdown:** 
 > - **Etymology & Cognate:** 
 
 ## Quelle (Sources)
 > [!info]- Quelle (Sources)
 > - **Textbook:** Netzwerk neu A1.2 Kurs- und Übungsbuch; S. 100
+> - **Online Wörterbuch:** [Dwds.de](dwds.de/wb/fit)
+> - **Online Gegenteil:** [Was its das gegenteil von.de](https://was-ist-das-gegenteil-von.de/fit)
