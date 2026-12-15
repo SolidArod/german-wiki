@@ -55,5 +55,5 @@ In guter Form für einen sportlich Wettkampf
 ## Quelle (Sources)
 > [!info]- Quelle (Sources)
 > - **Textbook:** Netzwerk neu A1.2 Kurs- und Übungsbuch; S. 100
-> - **Online Wörterbuch:** [Dwds.de](dwds.de/wb/fit)
+> - **Online Wörterbuch:** [Dwds.de](https://dwds.de/wb/fit)
 > - **Online Gegenteil:** [Was its das gegenteil von.de](https://was-ist-das-gegenteil-von.de/fit)
