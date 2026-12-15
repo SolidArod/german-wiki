@@ -8,7 +8,7 @@ tags:
   - adjectives
   - A1
   - A1-2
-opposite: ""
+opposite: unsportlich
 ---
 
 **Schnellnavigation:** [[#Einfache Erklärung (Deutsch)]] • [[#Aussprache]] • [[#Steigerung & Gegenteil]] • [[#Beispiele]] • [[#Wortfamilie & Herkunft]] • [[#Bedeutung (Englisch)]] • [[#Quelle (Sources)]]
@@ -33,7 +33,8 @@ In guter Form für einen sportlich Wettkampf
 
 ## Beispiele
 > [!example]+ Beispielsätze
-> - **
+> - *Ich muss mich ausruhen, um morgen **fit** zu sein.*
+> - *Jeden Morgen zwölf Minuten Gymnastik macho **fit** für den ganzen Tag*
 
 ## Wortfamilie & Herkunft
 > [!note]- Wortfamilie & Etymologie anzeigen
@@ -47,7 +48,7 @@ In guter Form für einen sportlich Wettkampf
 
 ## Bedeutung (Englisch)
 > [!tip]- Englische Übersetzung anzeigen (Tippen zum Öffnen)
-> - **English:** fit
+> - **English:** fit (or healthy or in good health condition)
 > - **Pronunciation Breakdown:** 
 > - **Etymology & Cognate:** 
 

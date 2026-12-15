@@ -42,6 +42,7 @@ separable: false
 > [!example]+ Beispielsätze
 > - **
 
+
 ## Wortfamilie & Herkunft
 > [!note]- Wortfamilie & Etymologie anzeigen
 > - **Wortfamilie:** 
