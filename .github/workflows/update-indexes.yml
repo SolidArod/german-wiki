@@ -27,11 +27,14 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Auto-link cross-references across notes
-        run: python scripts/auto_link.py
+      - name: Run wiki automation scripts
+        run: |
+          python scripts/auto_link.py
+          python scripts/collect_examples.py
+          python scripts/update_indexes.py
+          python scripts/update_stats.py
+          python scripts/update_wip.py
 
-      - name: Update folder index.md files
-        run: python scripts/update_indexes.py
 
       - name: Commit and push updated links & indexes
         env:
