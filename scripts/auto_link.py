@@ -126,12 +126,10 @@ def process_note(md_path: Path, sorted_terms):
     skip_section = False
     for line in body.splitlines():
         stripped_h = line.strip()
-                if stripped_h.startswith("## "):
-            skip_section = (
+        if stripped_h.startswith("## "):skip_section = (
                 stripped_h.startswith("## Verwandte Themen")
                 or stripped_h.startswith("## Aussprache")
-                or "(Englisch)" or
-"## Quelle" in stripped_h
+                or "(Englisch)" or "## Quelle" in stripped_h
             )
             out_lines.append(line)
             continue
