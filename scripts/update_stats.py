@@ -56,7 +56,12 @@ def main():
     for md_file in GLOSSARY_DIR.rglob("*.md"):
         if md_file.name.lower() == "index.md":
             continue
+        fm = parse_frontmatter(md_file.read_text(encoding="utf-8"))
+        tags_lower = [t.lower() for t in fm["tags"]]
+        if "unfinished" in tags_lower:
+            continue
         total_vocab += 1
+
         fm = parse_frontmatter(md_file.read_text(encoding="utf-8"))
         tags_lower = [t.lower() for t in fm["tags"]]
 
@@ -76,11 +81,13 @@ def main():
         if "nouns" in tags_lower and fm["gender"] in ("der", "die", "das"):
             gender_counts[fm["gender"]] += 1
 
-    concept_count = sum(
+        concept_count = sum(
         1
         for f in (CONTENT_DIR / "Concepts").rglob("*.md")
         if f.name.lower() != "index.md"
+        and "unfinished" not in [t.lower() for t in parse_frontmatter(f.read_text(encoding="utf-8"))["tags"]]
     )
+
 
     cefr_str = (
         " • ".join(f"**{lvl}:** {cnt}" for lvl, cnt in sorted(cefr_counts.items()))
