@@ -16,17 +16,17 @@ opposite: unsportlich
 ---
 
 ## Einfache Erklärung (Deutsch)
-In guter Form für einen sportlich Wettkampf
+In guter Form und leistungsfähig (besonders für Sport oder Arbeit).
 
 ## Aussprache
 > [!info]+ Phonetik & Audio
-> - **IPA:** `/.../`
-> - **Silben:** **...**
-> - **Audio:** [Auf dict.cc anhören](https://www.dict.cc/?s=Fit)
+> - **IPA:** `/fɪt/`
+> - **Silben:** **fit**
+> - **Audio:** [Auf dict.cc anhören](https://www.dict.cc/?s=fit)
 
 ## Steigerung & Gegenteil
 > [!abstract]+ Formen & Details
-> - **Positiv:** Fit
+> - **Positiv:** fit
 > - **Komparativ:** fitter
 > - **Superlativ:** am fittesten
 > - **Gegenteil (Antonym):** unsportlich; krank; müde
@@ -34,13 +34,12 @@ In guter Form für einen sportlich Wettkampf
 ## Beispiele
 > [!example]+ Beispielsätze
 > - *Ich muss mich ausruhen, um morgen **fit** zu sein.*
-> - *Jeden Morgen zwölf Minuten Gymnastik macho **fit** für den ganzen Tag*
+> - *Jeden Morgen zwölf Minuten Gymnastik machen **fit** für den ganzen Tag.*
 
 ## Wortfamilie & Herkunft
 > [!note]- Wortfamilie & Etymologie anzeigen
-> (nur prädikativ) ‘wohltrainiert, in guter Form’. Engl. fit ‘passend, angemessen, tauglich’ wird im Sinne von ‘gut vorbereitet, leistungsfähig’ Bestandteil der Sportsprache, dringt in der 1. Hälfte des 20. Jhs. ins Dt. und geht hier, ebenso wie die Steigerungsform topfit ‘in bester Form’, in die Allgemeinsprache ein. Die Herkunft ist ungewiß; die Annahme, engl. fit sei aus dem Part. Prät. von to fit ‘passend, angemessen sein’ hervorgegangen, bleibt zweifelhaft, da das Verb erheblich später als das Adjektiv bezeugt ist.
-> - **Wortfamilie:** 
-> - **Herkunft:** 
+> - **Wortfamilie:** die Fitness, das Fitnessstudio, der Fitnesstrainer, topfit, sich fit halten
+> - **Herkunft:** Entlehnt in der ersten Hälfte des 20. Jahrhunderts aus dem englischen *fit* („passend, gut vorbereitet, leistungsfähig“), zunächst als Begriff der Sportsprache. Die weitere Herkunft des englischen Wortes ist ungewiss.
 
 ## Verwandte Themen
 - 
@@ -49,12 +48,12 @@ In guter Form für einen sportlich Wettkampf
 
 ## Bedeutung (Englisch)
 > [!tip]- Englische Übersetzung anzeigen (Tippen zum Öffnen)
-> - **English:** fit (or healthy or in good health condition)
-> - **Pronunciation Breakdown:** 
-> - **Etymology & Cognate:** 
+> - **English:** fit / in good shape / healthy
+> - **Pronunciation Breakdown:** **fit** — pronounced almost identically to English *"fit"* (short, crisp *i* sound `/ɪ/`)
+> - **Etymology & Cognate:** Borrowed directly from English **fit** ("suitable, well-trained, in good condition") in the early 20th century via sports terminology, later entering everyday German along with compounds like *topfit* ("in top shape") and *Fitness*.
 
 ## Quelle (Sources)
 > [!info]- Quelle (Sources)
 > - **Textbook:** Netzwerk neu A1.2 Kurs- und Übungsbuch; S. 100
-> - **Online Wörterbuch:** [Dwds.de](https://dwds.de/wb/fit)
-> - **Online Gegenteil:** [Was its das gegenteil von.de](https://was-ist-das-gegenteil-von.de/fit)
+> - **Online Wörterbuch:** [DWDS.de](https://www.dwds.de/wb/fit)
+> - **Online Gegenteil:** [Was ist das Gegenteil von.de](https://www.was-ist-das-gegenteil-von.de/fit)
