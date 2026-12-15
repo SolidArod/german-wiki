@@ -38,6 +38,7 @@ In guter Form für einen sportlich Wettkampf
 
 ## Wortfamilie & Herkunft
 > [!note]- Wortfamilie & Etymologie anzeigen
+> (nur prädikativ) ‘wohltrainiert, in guter Form’. Engl. fit ‘passend, angemessen, tauglich’ wird im Sinne von ‘gut vorbereitet, leistungsfähig’ Bestandteil der Sportsprache, dringt in der 1. Hälfte des 20. Jhs. ins Dt. und geht hier, ebenso wie die Steigerungsform topfit ‘in bester Form’, in die Allgemeinsprache ein. Die Herkunft ist ungewiß; die Annahme, engl. fit sei aus dem Part. Prät. von to fit ‘passend, angemessen sein’ hervorgegangen, bleibt zweifelhaft, da das Verb erheblich später als das Adjektiv bezeugt ist.
 > - **Wortfamilie:** 
 > - **Herkunft:** 
 
