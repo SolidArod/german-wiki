@@ -37,7 +37,7 @@ Handwerker, der gewerblich Backwaren herstellt
 
 ## Wortfamilie & Herkunft
 > [!note]- Wortfamilie & Etymologie anzeigen
-> - **Wortfamilie:** 
+> - **Wortfamilie:** backen, 
 > - **Herkunft:** 
 
 ## Verwandte Themen
