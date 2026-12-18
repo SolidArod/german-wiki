@@ -1,7 +1,14 @@
 ---
 title: "erklären"
 aliases:
-  - 
+  - erkläre
+  - erklärst
+  - erklärt
+  - erklären
+  - erklärte
+  - erklärtest
+  - erklärten
+  - erklärtet
 tags:
   - verb
   - A1
@@ -28,17 +35,17 @@ separable: false
 > [!abstract]+ Präsens-Tabelle
 > | Pronomen | Form |
 > | :--- | :--- |
-> | ich |  |
-> | du |  |
-> | er/sie/es |  |
-> | wir |  |
-> | ihr |  |
-> | sie/Sie |  |
+> | ich | erkläre |
+> | du | erklärst |
+> | er/sie/es | erklärt |
+> | wir | erklären |
+> | ihr | erklärt |
+> | sie/Sie | erklären |
 
 ## Vergangenheit
 > [!info]- Präteritum & Perfekt anzeigen
-> - **Präteritum:** 
-> - **Perfekt:** hat / ist 
+> - **Präteritum:** erklärte
+> - **Perfekt:** hat erklärt
 
 ## Beispiele
 > [!example]+ Beispielsätze
@@ -57,11 +64,11 @@ separable: false
 
 ## Bedeutung (Englisch)
 > [!tip]- Englische Übersetzung anzeigen (Tippen zum Öffnen)
-> - **English:** 
+> - **English:** to explain
 > - **Pronunciation Breakdown:** 
 > - **Case Governed:** 
 > - **Etymology & Cognate:** 
 
 ## Quelle (Sources)
 > [!info]- Quelle (Sources)
-> - **Textbook:** Netzwerk neu A1.2 Kurs- und Übungsbuch; S. (Pg no)
+> - **Textbook:** Netzwerk neu A1.2 Kurs- und Übungsbuch; S. 88
