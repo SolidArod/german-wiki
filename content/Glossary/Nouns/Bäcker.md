@@ -22,7 +22,7 @@ plural: die Bäcker
 > - **Wortart:** Nomen
 
 ## Einfache Erklärung (Deutsch)
-
+Handwerker, der gewerblich Backwaren herstellt
 
 ## Aussprache
 > [!info]+ Phonetik & Audio
