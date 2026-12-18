@@ -1,7 +1,7 @@
 ---
 title: der Bäcker
-aliases:
-  - 
+aliases: 
+  - Bäckerin
 tags:
   - nouns
   - A1
@@ -38,7 +38,7 @@ Handwerker, der gewerblich Backwaren herstellt
 ## Wortfamilie & Herkunft
 > [!note]- Wortfamilie & Etymologie anzeigen
 > - **Wortfamilie:** backen, Bäckerei, hausbacken
-> - **Herkunft:** 
+> - **Herkunft:** wer Brot u. dgl. bäckt’, ahd. beckeri (Hs. 12. Jh.), mhd. becker, asächs. bakkeri, mnd. becker, mnl. baker, backer, nl. bakker, aengl. bæcere, engl. baker, anord. bakari. Ehemals ein vornehmlich nordd. md. Wort gegenüber obd., besonders westobd. Pfister (ahd. phistur, 9. Jh., aus lat. pistor) und obd. Beck (ahd. brōtbecko, Hs. 12. Jh.); vgl. W. Braun in: Zur Ausbildung d. Norm d. dt. Literaturspr. 2 (1976) 55 ff.
 
 ## Verwandte Themen
 - 
@@ -47,7 +47,7 @@ Handwerker, der gewerblich Backwaren herstellt
 
 ## Bedeutung (Englisch)
 > [!tip]- Englische Übersetzung anzeigen (Tippen zum Öffnen)
-> - **English:** 
+> - **English:** the baker
 > - **Pronunciation Breakdown:** 
 > - **Etymology & Cognate:** 
 
