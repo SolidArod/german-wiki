@@ -32,7 +32,8 @@ Handwerker, der gewerblich Backwaren herstellt
 
 ## Beispiele
 > [!example]+ Beispielsätze
-> - **
+> - *ein frisches Brot, Brötchen beim **Bäcker** holen*
+> - 
 
 ## Wortfamilie & Herkunft
 > [!note]- Wortfamilie & Etymologie anzeigen
